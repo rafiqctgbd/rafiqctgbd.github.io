@@ -5,3 +5,6 @@ facebook-*.png
 facebook-posts.md
 youtube-*.png
 sixseasons-brand/
+
+# Private files kept beside the site, never published
+NotToBeInRepo/
