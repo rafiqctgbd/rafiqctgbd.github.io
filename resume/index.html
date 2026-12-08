@@ -44,6 +44,7 @@
   "knowsAbout": ["Healthcare IT management", "IT infrastructure", "Network administration", "Patient data integrity", "GHC/Wafid medical processing", "CCTV and biometric attendance systems", "Process automation", "Python", "Android development"],
   "worksFor": { "@type": "Organization", "name": "Accu Health Diagnostics Ltd" },
   "address": { "@type": "PostalAddress", "addressLocality": "Chattogram", "addressCountry": "Bangladesh" },
+  "image": "https://mohammadrafiqulislam.com/assets/rafiq-photo.jpg",
   "email": "me@mohammadrafiqulislam.com",
   "telephone": "+8801758313181",
   "sameAs": ["https://github.com/rafiqctgbd", "https://www.linkedin.com/in/mohammad-rafiqul-islam-bd"]
@@ -208,6 +209,16 @@
       font-size: 2.2rem;
       color: #fff;
       border: 2px solid rgba(14, 165, 233, 0.3);
+    }
+
+    .profile-photo img {
+      display: block;
+      width: 96px;
+      height: 128px;
+      object-fit: cover;
+      border-radius: 14px;
+      border: 2px solid rgba(14, 165, 233, 0.3);
+      flex-shrink: 0;
     }
 
     .profile-info h1 {
@@ -1147,7 +1158,10 @@
         <a href="/">Portfolio</a><span>/</span>Resume
       </div>
       <div class="profile-row">
-        <div class="profile-avatar">R</div>
+        <picture class="profile-photo">
+          <source srcset="/assets/rafiq-photo.webp" type="image/webp">
+          <img src="/assets/rafiq-photo.jpg" alt="Mohammad Rafiqul Islam" width="300" height="400">
+        </picture>
         <div class="profile-info">
           <h1>Mohammad <span>Rafiqul Islam</span></h1>
           <p class="profile-subtitle">Senior IT Manager · Healthcare IT · Infrastructure &amp; Automation</p>
@@ -1282,7 +1296,7 @@
             style="color:var(--text)">9+ years leading the IT department of Accu Health Diagnostics Ltd.</strong>, a
           GCC-accredited (GHC/Wafid) medical diagnostic centre in Chattogram handling <strong
             style="color:var(--text)">100+ patient cases a day</strong>. Responsible for the systems a clinical
-          operation depends on every working hour: a 5-person IT team, around 30 PCs, 2 servers and 3 branches, the
+          operation depends on every working hour: a 6-person IT team, around 70 PCs, 3 servers and 3 branches, the
           Hospital Information System (HIS) and the diagnostic machines connected to it, daily data backups, network and
           internet, CCTV and biometric attendance. Promoted from Manager to Senior Manager (IT) in 2024.
         </p>
@@ -1303,7 +1317,7 @@
             <div class="stat-label">Cases / Day</div>
           </div>
           <div class="stat-box">
-            <div class="stat-num">5</div>
+            <div class="stat-num">6</div>
             <div class="stat-label">IT Staff Led</div>
           </div>
           <div class="stat-box">
@@ -1347,7 +1361,7 @@
               <div class="tl-location">📍 Agrabad C/A, Chattogram, Bangladesh · Manager — IT, Mar 2017 – 2024;
                 promoted to Senior Manager — IT in 2024</div>
               <ul class="tl-list">
-                <li>Lead the IT department — a <strong>team of 5</strong> supporting <strong>around 30 PCs, 2 servers
+                <li>Lead the IT department — a <strong>team of 6</strong> supporting <strong>around 70 PCs, 3 servers
                   and 3 branches</strong> — for a high-volume diagnostic centre processing <strong>100+ medical cases
                   daily</strong>
                 </li>
