@@ -1087,6 +1087,11 @@
             you are placing and on the ends of kept lines too.</li>
           <li><strong>Add a corner on a side:</strong> a selected plot shows a small dot in the middle of each long side. Hold it and
             drag it where the new corner belongs.</li>
+          <li><strong>Corner angles and triangles:</strong> under a selected plot, <span class="ui">Corner angles</span> shows each inside
+            angle in degrees (nearly straight corners are left out), and <span class="ui">Triangles</span> splits the plot into triangles A, B,
+            C… with dashed lines and their lengths, as an amin draws them: area = base × height ÷ 2, and the triangles add up to the plot's
+            area. <span class="ui">Arrange triangle lines</span>: tap two corners to draw a line yourself, or pick a corner for every line from
+            it; the app fills in the rest. The PDF report follows both switches, with a triangle table (<span class="ui">Pro</span>).</li>
           <li><span class="ui">Delete plot</span> removes it (Undo brings it back).</li>
           <li><strong>Recorded area:</strong> under a selected plot, type the area the khatian or deed records in
             <span class="ui">Recorded area (khatian or deed), decimal</span>. The app shows how far the measurement differs, in decimal
@@ -1119,7 +1124,7 @@
           <li><strong>PDF report:</strong> select a plot and tap <span class="ui">Share PDF</span> to send it by WhatsApp, e-mail or
             Drive. For several plots, use the ⋮ menu › <span class="ui">Share or save PDF report…</span>: tick the plots, then
             <span class="ui">Share</span> or <span class="ui">Save</span>. It lists each plot's area, sides and perimeter, and the
-            calibration used, and draws the distance lines you kept on the map with their lengths; every page ends with the app's name, a link to it on Google Play and a QR code of that link. In the dialog, <span class="ui">All plots on one page</span> puts every ticked plot on one page at one scale with a table of the areas and the total; turn off <span class="ui">With the Mouza map image</span> for a clean sheet on white; <span class="ui">Preview and frame the map</span> lets you drag and pinch the map on the page (all plots move together, so their places and the scale stay true). <span class="ui">Report details</span> adds a title, the owner or applicant, khatian, mouza, JL, sheet, survey, upazila and district, and who prepared it, with an optional framed sheet (a title block, a legend and a box to sign). Your designation, phone, office name and address are typed once in Settings › <span class="ui">PDF report details</span>: the office name and address head the dag PDF, and your name and a box to sign also go on the field area, khatian shares and deed records PDFs (<span class="ui">Pro</span>: a free user watches one ad for each PDF with these details; turn them off for a plain PDF).</li>
+            calibration used, and draws the distance lines you kept on the map with their lengths; every page ends with the app's name, a link to it on Google Play and a QR code of that link. In the dialog, <span class="ui">All plots on one page</span> puts every ticked plot on one page at one scale with a table of the areas and the total; turn off <span class="ui">With the Mouza map image</span> for a clean sheet on white; <span class="ui">Preview and frame the map</span> lets you drag and pinch the map on the page (all plots move together, so their places and the scale stay true). <span class="ui">Report details</span> adds a title, the owner or applicant, khatian, mouza, JL, sheet, survey, upazila and district, and who prepared it, with an optional framed sheet (a title block, a legend and a box to sign). Your designation, phone, office name and address are typed once in Settings › <span class="ui">PDF report details</span>: the office name and address head the dag PDF, and your name and a box to sign also go on the field area, khatian shares and deed records PDFs (<span class="ui">Pro</span>: a free user watches one ad for each PDF with these details; turn them off for a plain PDF). Add your own business <span class="ui">Logo</span> there too, left of the office name (never a government emblem or seal). The PDF can also show each plot's triangle lines (section 5), <span class="ui">Dimension lines</span> (side lengths on thin lines outside the plots, a side shared by two plots written once) and a <span class="ui">Map piece beside the drawing</span>: a small picture of the scanned map round the plots, left of the white drawing.</li>
           <li><strong>Backup:</strong> Settings › <span class="ui">Back up maps and plots</span> saves one file with every map,
             plot and Google map outline. On a new phone, <span class="ui">Restore from a backup</span> adds them back; nothing
             already on the phone is deleted. The file is read back after saving; if it is not whole (the card full, the connection lost), it is
@@ -1244,26 +1249,36 @@
         <h3 id="g-compare">11. Compare surveys (pentagraph)</h3>
         <p>Which old CS, SA or RS dag is today's BS dag? Open one survey's map of a mouza, tap <span class="ui">⋮</span> ›
           <span class="ui">Compare surveys (pentagraph)</span> (<span class="ui">Pro</span>) and pick another
-          survey's map of the same mouza. Both maps need their scale set. The first map shows on top, the other below.</p>
+          survey's map of the same mouza. Both maps need their scale set. Easy steps come first, one map at a time.</p>
         <ol>
-          <li><strong>Set matching points:</strong> put the top crosshair on a place you can find on both maps (a road junction, canal
-            crossing, bridge or mouza boundary corner) and tap <span class="ui">Mark</span>; put the bottom crosshair on the same place and
-            tap <span class="ui">Set here</span>. Two points match the maps; three or four, close around your dags and on different sides,
-            fit better. The app shows how far off the worst point is, and warns if one does not agree with the others.</li>
-          <li>With <span class="ui">Follow</span> on, both maps move and zoom together. Every survey's dags show on both maps in its own
-            colour: CS red, SA orange, RS green, BS blue. Tap <span class="ui">+</span> above the lower map to add a third survey.</li>
-          <li><strong>Tap a dag</strong> to see which dags of the other surveys lie under it: each one's area in decimal and square feet,
-            how much of this dag it covers and how much of that dag lies here. Draw the dags on each map first (section 4).</li>
-          <li><strong>Whole map:</strong> with at least two matching points, the layers button on the top map lays the whole of the lower
-            survey over it: every dag, drawn or not, in that survey's colour, the paper see-through. Use <span class="ui">Clean up</span>,
-            <span class="ui">Opacity</span> and <span class="ui">Fade this map</span> to read the lines. It fits best near the points.</li>
-          <li><strong>Report:</strong> the PDF button at the top right asks which surveys and dags to include, whether to add each survey's
-            drawing and parts of the original maps, and the upazila and district. The PDF has the sheet details, the overlay at a stated
-            scale (true when printed on A4 at 100%), a quick table of which dag lies in which, each survey's dags with areas and side
-            lengths, the scans with the other surveys' lines laid over, and the full overlap table.</li>
+          <li><strong>One place on each map:</strong> zoom in and put the crosshair exactly on a place you can find on both maps (a road
+            junction, canal crossing, bridge or mouza boundary corner) and tap <span class="ui">This place</span>. The other map opens where
+            that place should be, with a small picture of what you marked: put the crosshair on the same place and tap
+            <span class="ui">The same place</span>.</li>
+          <li><strong>Turn until the lines meet:</strong> the other survey's lines now lie over this map, pinned at your place. Look at lines
+            far from it, <span class="ui">Turn</span> until they lie on each other, then <span class="ui">Done</span>. For a closer match, tap
+            <span class="ui">Another place</span> and mark a second place far from the first.</li>
+          <li><strong>Read the overlay:</strong> the slider fades from one survey to the other; the full-screen button hides the rest.</li>
+          <li><strong>Which old dags is my land in?</strong> Tap inside any dag of this map. The app finds the other survey's dags under it,
+            shades them, and lists how much of your dag lies in each (per cent and decimal) and how much of that dag it is. Tap a ✎ line to
+            type the old dag's number, then <span class="ui">Keep</span> to save the dags on both maps (Undo takes them back) or
+            <span class="ui">Discard</span>. Check the shaded dags against the printed lines.</li>
+          <li><strong>Report:</strong> the PDF button at the top right gives a one-page <span class="ui">PDF of just what is on the
+            screen</span>, or the full report: it asks which surveys and dags to include, whether to add each survey's drawing and parts of
+            the original maps, and the upazila and district, and has the sheet details, the overlay at a stated scale (true when printed on
+            A4 at 100%), a quick table of which dag lies in which, each survey's dags with areas and side lengths, the scans with the other
+            surveys' lines laid over, and the full overlap table.</li>
+          <li><strong>Two maps:</strong> <span class="ui">Two maps</span> shows the first map on top and the other below
+            (<span class="ui">Compare on one screen (easy)</span> goes back). There, mark more matching points (<span class="ui">Mark</span> on
+            the top map, <span class="ui">Set here</span> on the same place below; three or four close around your dags fit better, and the
+            app warns if one does not agree with the others); with <span class="ui">Follow</span> on both maps move together; every survey's
+            dags show in its own colour (CS red, SA orange, RS green, BS blue); <span class="ui">+</span> above the lower map adds a third
+            survey; and the layers button lays the whole lower survey over the top map (<span class="ui">Clean up</span>,
+            <span class="ui">Opacity</span>, <span class="ui">Fade this map</span>).</li>
         </ol>
         <div class="tip-box"><strong>An approximate comparison, not an official pentagraph.</strong> Old maps were drawn by hand: the
-          fit is good near the matching points and drifts away from them. For mutation, disputes or court, use a licensed surveyor (amin)
+          fit is good near the matching points and drifts away from them, and a match by eye from one place is rougher still (the report says
+          so). For mutation, disputes or court, use a licensed surveyor (amin)
           and your land office.</div>
 
         <h3 id="g-divide">12. Divide a plot (batwara)</h3>
@@ -1662,6 +1677,7 @@
           <li><strong>পুরো দাগ সরানো বা ঘোরানো:</strong> দাগ বেছে <span class="ui">দাগটি সরান বা ঘোরান</span> চাপুন। ম্যাপ সরালে দাগটি ক্রসহেয়ারের সাথে চলে; ঘোরানোর বোতাম বা উল্টান দিয়ে মিলিয়ে <span class="ui">এখানে বসান</span> চাপুন। নাম, রেকর্ডের জমি ও মাঠের বাহু ঠিক থাকে; Undo চাপলে ফেরে। ভাগ করা দাগ সরানো যায় না।</li>
           <li><strong>জুম লেন্স:</strong> অথবা কোণের সাদা বিন্দু চেপে ধরে টানুন। আঙুলের পাশে একটি লেন্স ম্যাপ কাছ থেকে দেখায়, বাহুর মাপ ও দাগের নতুন জমিসহ; আস্তে টানলে সূক্ষ্মভাবে সরে। ছেড়ে দিলে বসে যায় (একবার Undo)। বসাতে থাকা বিন্দু আর রাখা লাইনের প্রান্তেও কাজ করে।</li>
           <li><strong>বাহুতে নতুন কোণ:</strong> বেছে নেওয়া দাগের প্রতিটি লম্বা বাহুর মাঝখানে একটি ছোট বিন্দু দেখায়। সেটি চেপে ধরে নতুন কোণের জায়গায় টেনে নিন।</li>
+          <li><strong>কোণের মাপ ও ত্রিভুজ:</strong> বেছে নেওয়া দাগের নিচে <span class="ui">কোণের মাপ</span> প্রতিটি কোণের ভেতরের মাপ ডিগ্রিতে দেখায় (প্রায় সোজা কোণে দেখায় না), আর <span class="ui">ত্রিভুজে ভাগ</span> দাগটিকে ক, খ, গ… ত্রিভুজে ভাগ করে, ড্যাশ রেখা ও তাদের মাপসহ, আমিন যেভাবে আঁকেন: ক্ষেত্রফল = ভূমি × উচ্চতা ÷ ২, আর ত্রিভুজগুলোর যোগফল দাগের জমির সমান। <span class="ui">ত্রিভুজ রেখা সাজান</span>: দুটি কোণ ছুঁয়ে নিজে রেখা দিন, বা একটি কোণ বেছে সেখান থেকে সব রেখা নিন; বাকিটা অ্যাপ ভরে দেয়। PDF রিপোর্ট দুটি সুইচ মেনে চলে, ত্রিভুজের তালিকাসহ (<span class="ui">Pro</span>)।</li>
           <li><span class="ui">দাগ মুছুন</span> দাগটি সরিয়ে দেয় (Undo করলে ফিরে আসে)। কোণ সরানোর সময় পাশের দুই বাহুর মাপ আর সেখানে দাগের কোণ (ডিগ্রিতে) ঠিক পাশেই দেখায়, তাই যত জুম করুন চোখে থাকে।</li>
           <li><strong>রেকর্ডের জমি:</strong> বেছে নেওয়া দাগের নিচে <span class="ui">রেকর্ডের জমি (খতিয়ান বা দলিল), শতক</span>-এ খতিয়ান বা দলিলের জমি লিখুন। মাপ কত কম-বেশি, শতক ও শতাংশে দেখায় (২%-এর বেশি হলে লাল), আর PDF রিপোর্টেও থাকে।</li>
           <li><strong>দাগ খুঁজুন:</strong> দুই বা বেশি দাগ থাকলে ওপরের খোঁজার আইকন দিয়ে দাগ নম্বর বা নাম লিখে (বাংলা বা ইংরেজি অঙ্কে) দাগটি খুঁজে সেখানে জুম করা যায়। <span class="ui">অন্য ম্যাপে</span> আপনার অন্য সেভ করা ম্যাপে একই নম্বরের দাগ দেখায়; চাপলে সেই ম্যাপ দাগের ওপর খোলে।</li>
@@ -1672,7 +1688,7 @@
 
         <h3>৬. রিপোর্ট ও এক্সপোর্ট</h3>
         <ol>
-          <li><strong>PDF রিপোর্ট:</strong> একটি দাগ বেছে <span class="ui">PDF শেয়ার</span>-এ ট্যাপ করে হোয়াটসঅ্যাপ, ই-মেইল বা ড্রাইভে পাঠান। কয়েকটি দাগের জন্য ⋮ মেনু › <span class="ui">PDF রিপোর্ট শেয়ার / সেভ করুন…</span>: দাগগুলোতে টিক দিয়ে <span class="ui">শেয়ার</span> বা <span class="ui">সেভ</span> চাপুন। এতে প্রতিটি দাগের আয়তন, বাহু, পরিসীমা এবং ব্যবহৃত ক্যালিব্রেশন থাকে, আর ম্যাপে রাখা দূরত্বের লাইনগুলো তাদের মাপসহ আঁকা থাকে; প্রতিটি পাতার শেষে অ্যাপের নাম, Google Play-র লিংক ও তার QR কোড থাকে। ডায়ালগে <span class="ui">সব দাগ এক পাতায়</span> চালু করলে টিক দেওয়া সব দাগ একই স্কেলে এক পাতায় আসে, নিচে ক্ষেত্রফলের তালিকা ও মোট; <span class="ui">মৌজা ম্যাপের ছবি সহ</span> বন্ধ করলে সাদা পাতায় শুধু দাগ, প্রিন্টে পরিষ্কার; <span class="ui">প্রিভিউ দেখে ম্যাপ সাজান</span> দিয়ে পাতায় ম্যাপ টেনে সরান ও দুই আঙুলে ছোট-বড় করুন (সব দাগ একসাথে সরে, তাই অবস্থান ও স্কেল ঠিক থাকে)। <span class="ui">প্রতিবেদনের তথ্য</span> দিয়ে শিরোনাম, জমির মালিক বা আবেদনকারী, খতিয়ান, মৌজা, জেএল, সিট, জরিপ, উপজেলা, জেলা ও প্রস্তুতকারীর নাম দিন, চাইলে ফ্রেমসহ শিট (তথ্যের ঘর, সাংকেতিক চিহ্ন ও স্বাক্ষরের ঘর)। আপনার পদবি, ফোন, অফিসের নাম ও ঠিকানা একবারই দিন সেটিংস › <span class="ui">PDF প্রতিবেদনের তথ্য</span>-এ: অফিসের নাম ও ঠিকানা দাগের PDF-এর ওপরে থাকে, আর আপনার নাম ও স্বাক্ষরের ঘর মাঠের মাপ, খতিয়ানের অংশ ও দলিলের রেকর্ডের PDF-এও যায় (<span class="ui">Pro</span>: ফ্রি ব্যবহারকারী এই তথ্যসহ প্রতিটি PDF-এ একটি বিজ্ঞাপন দেখেন; বন্ধ করলে সাধারণ PDF)।</li>
+          <li><strong>PDF রিপোর্ট:</strong> একটি দাগ বেছে <span class="ui">PDF শেয়ার</span>-এ ট্যাপ করে হোয়াটসঅ্যাপ, ই-মেইল বা ড্রাইভে পাঠান। কয়েকটি দাগের জন্য ⋮ মেনু › <span class="ui">PDF রিপোর্ট শেয়ার / সেভ করুন…</span>: দাগগুলোতে টিক দিয়ে <span class="ui">শেয়ার</span> বা <span class="ui">সেভ</span> চাপুন। এতে প্রতিটি দাগের আয়তন, বাহু, পরিসীমা এবং ব্যবহৃত ক্যালিব্রেশন থাকে, আর ম্যাপে রাখা দূরত্বের লাইনগুলো তাদের মাপসহ আঁকা থাকে; প্রতিটি পাতার শেষে অ্যাপের নাম, Google Play-র লিংক ও তার QR কোড থাকে। ডায়ালগে <span class="ui">সব দাগ এক পাতায়</span> চালু করলে টিক দেওয়া সব দাগ একই স্কেলে এক পাতায় আসে, নিচে ক্ষেত্রফলের তালিকা ও মোট; <span class="ui">মৌজা ম্যাপের ছবি সহ</span> বন্ধ করলে সাদা পাতায় শুধু দাগ, প্রিন্টে পরিষ্কার; <span class="ui">প্রিভিউ দেখে ম্যাপ সাজান</span> দিয়ে পাতায় ম্যাপ টেনে সরান ও দুই আঙুলে ছোট-বড় করুন (সব দাগ একসাথে সরে, তাই অবস্থান ও স্কেল ঠিক থাকে)। <span class="ui">প্রতিবেদনের তথ্য</span> দিয়ে শিরোনাম, জমির মালিক বা আবেদনকারী, খতিয়ান, মৌজা, জেএল, সিট, জরিপ, উপজেলা, জেলা ও প্রস্তুতকারীর নাম দিন, চাইলে ফ্রেমসহ শিট (তথ্যের ঘর, সাংকেতিক চিহ্ন ও স্বাক্ষরের ঘর)। আপনার পদবি, ফোন, অফিসের নাম ও ঠিকানা একবারই দিন সেটিংস › <span class="ui">PDF প্রতিবেদনের তথ্য</span>-এ: অফিসের নাম ও ঠিকানা দাগের PDF-এর ওপরে থাকে, আর আপনার নাম ও স্বাক্ষরের ঘর মাঠের মাপ, খতিয়ানের অংশ ও দলিলের রেকর্ডের PDF-এও যায় (<span class="ui">Pro</span>: ফ্রি ব্যবহারকারী এই তথ্যসহ প্রতিটি PDF-এ একটি বিজ্ঞাপন দেখেন; বন্ধ করলে সাধারণ PDF)। সেখানে অফিসের নামের বাঁয়ে নিজের ব্যবসার <span class="ui">লোগো</span>-ও দিতে পারেন (সরকারি মনোগ্রাম বা সিল কখনো নয়)। PDF-এ চাইলে প্রতিটি দাগের ত্রিভুজ রেখা (অংশ ৫), <span class="ui">ডাইমেনশন লাইন</span> (দাগের বাইরে সরু রেখায় বাহুর মাপ, দুই দাগের একই বাহু একবার লেখা) আর <span class="ui">পাশে মৌজা ম্যাপের অংশ</span> থাকে: সাদা নকশার বাঁয়ে দাগগুলোর চারপাশের স্ক্যান করা ম্যাপের ছোট ছবি।</li>
           <li><strong>ব্যাকআপ:</strong> সেটিংস › <span class="ui">ম্যাপ ও দাগের ব্যাকআপ</span> প্রতিটি ম্যাপ, দাগ ও গুগল ম্যাপ আউটলাইনসহ একটি ফাইল সংরক্ষণ করে। নতুন ফোনে <span class="ui">ব্যাকআপ থেকে রিস্টোর</span> সেগুলো ফিরিয়ে আনে; ফোনে যা আগে থেকে আছে তার কিছুই মোছা হয় না। সেভ করার পর ফাইলটি আবার পড়ে যাচাই হয়; পুরোটা লেখা না গেলে (কার্ড ভর্তি বা সংযোগ কেটে গেলে) ফাইলটি মুছে অ্যাপ তা জানায়।</li>
           <li><strong>দাগের তালিকা (CSV):</strong> ⋮ মেনু › <span class="ui">দাগের তালিকা এক্সপোর্ট (Excel, CSV)…</span> (<span class="ui">Pro</span>) প্রতিটি দাগের এক সারি সংরক্ষণ করে: সব এককে জমি, কানি–গণ্ডা, পরিসীমা, বাহু, রেকর্ডের জমি ও পার্থক্য, শেষে মোট। এক্সেল, গুগল শিটস বা লিব্রেঅফিসে খোলে, বাংলাসহ।</li>
           <li><strong>DXF:</strong> ⋮ মেনু › <span class="ui">DXF এক্সপোর্ট…</span> অটোক্যাড ও অন্যান্য ক্যাড সফটওয়্যারের জন্য দাগগুলো সংরক্ষণ করে (একক: ভূমির ইঞ্চি, অফিসিয়াল মৌজা DWG ড্রয়িংয়ের মতোই)।</li>
@@ -1747,24 +1763,30 @@
         <h3>১১. তুলনামূলক নকশা (পেন্টাগ্রাফ)</h3>
         <p>পুরোনো সিএস, এসএ বা আরএস-এর কোন দাগ আজকের বিএস দাগে? একটি মৌজার এক জরিপের ম্যাপ খুলে <span class="ui">⋮</span> ›
           <span class="ui">তুলনামূলক নকশা (পেন্টাগ্রাফ)</span> (<span class="ui">Pro</span>)-এ ট্যাপ করুন, আর একই মৌজার
-          অন্য জরিপের ম্যাপ বেছে নিন। দুটি ম্যাপেরই স্কেল ঠিক থাকতে হবে। প্রথম ম্যাপ ওপরে, অন্যটি নিচে দেখায়।</p>
+          অন্য জরিপের ম্যাপ বেছে নিন। দুটি ম্যাপেরই স্কেল ঠিক থাকতে হবে। প্রথমে সহজ ধাপ, এক সময়ে এক ম্যাপ।</p>
         <ol>
-          <li><strong>একই বিন্দু বসান:</strong> ওপরের ক্রসহেয়ার এমন জায়গায় রাখুন যা দুই ম্যাপেই পাওয়া যায় (রাস্তার মোড়, খালের ক্রসিং,
-            ব্রিজ বা মৌজার সীমানার কোণ) আর <span class="ui">চিহ্ন দিন</span> চাপুন; নিচের ক্রসহেয়ার একই জায়গায় রেখে
-            <span class="ui">এখানে বসান</span> চাপুন। দুটি বিন্দুতেই ম্যাপ মেলে; দাগের কাছাকাছি বিভিন্ন দিকে তিন-চারটি দিলে আরও ভালো মেলে।
-            অ্যাপ দেখায় সবচেয়ে বেশি অমিল কত, আর কোনো বিন্দু বাকিগুলোর সাথে না মিললে জানায়।</li>
-          <li><span class="ui">অনুসরণ</span> চালু থাকলে দুই ম্যাপ একসাথে সরে ও জুম হয়। প্রতিটি জরিপের দাগ দুই ম্যাপেই নিজের রঙে দেখায়:
-            সিএস লাল, এসএ কমলা, আরএস সবুজ, বিএস নীল। নিচের ম্যাপের ওপরের <span class="ui">+</span> চেপে তৃতীয় জরিপ যোগ করুন।</li>
-          <li><strong>কোনো দাগে ট্যাপ করুন:</strong> দেখাবে অন্য জরিপগুলোর কোন কোন দাগ এর নিচে, প্রতিটির জমি শতক ও বর্গফুটে, এই দাগের
-            কত অংশ আর ওই দাগের কত অংশ। আগে প্রতিটি ম্যাপে দাগগুলো আঁকুন (অংশ ৪)।</li>
-          <li><strong>পুরো ম্যাপ:</strong> অন্তত দুটি বিন্দু মেলানো থাকলে ওপরের ম্যাপের লেয়ার বোতাম নিচের জরিপের পুরো ম্যাপ এর ওপর বসায়: আঁকা হোক বা না হোক
-            সব দাগ, সেই জরিপের রঙে, কাগজ স্বচ্ছ। রেখা পড়তে <span class="ui">পরিষ্কার</span>, <span class="ui">অস্বচ্ছতা</span> ও <span class="ui">এই ম্যাপ ফিকে</span> ব্যবহার করুন। বিন্দুগুলোর কাছে সবচেয়ে ভালো মেলে।</li>
-          <li><strong>রিপোর্ট:</strong> ওপরের ডানের PDF বোতাম জানতে চায় কোন জরিপ ও কোন দাগ রাখবেন, প্রতি জরিপের নকশা ও মূল ম্যাপের অংশ রাখবেন কি না, আর উপজেলা ও জেলা।
-            PDF-এ থাকে শিটের তথ্য, নির্দিষ্ট স্কেলে নকশা (A4-এ ১০০% মাপে প্রিন্ট করলে ঠিক থাকে), কোন দাগ কোন দাগে পড়েছে তার ছোট তালিকা, প্রতি জরিপের দাগ জমি ও
-            বাহুর মাপসহ, অন্য জরিপের রেখাসহ স্ক্যান, এবং মিলের পুরো তালিকা।</li>
+          <li><strong>দুই ম্যাপে একটি করে জায়গা:</strong> জুম করে ক্রসহেয়ার ঠিক এমন জায়গায় রাখুন যা দুই ম্যাপেই পাওয়া যায় (রাস্তার মোড়, খালের ক্রসিং,
+            ব্রিজ বা মৌজার সীমানার কোণ) আর <span class="ui">এই জায়গা</span> চাপুন। অন্য ম্যাপটি সেই জায়গার কাছে খোলে, পাশে আপনার চিহ্নিত জায়গার ছোট ছবি:
+            ক্রসহেয়ার একই জায়গায় রেখে <span class="ui">একই জায়গা</span> চাপুন।</li>
+          <li><strong>রেখা না মেলা পর্যন্ত ঘোরান:</strong> অন্য জরিপের রেখা এখন এই ম্যাপের ওপর, আপনার জায়গায় আটকানো। জায়গা থেকে দূরের রেখা দেখে
+            <span class="ui">ঘোরান</span>, যতক্ষণ না একটির ওপর আরেকটি পড়ে, তারপর <span class="ui">ঠিক আছে</span>। আরও ভালো মেলাতে
+            <span class="ui">আরেকটি জায়গা</span> চেপে প্রথমটি থেকে দূরে দ্বিতীয় জায়গা দিন।</li>
+          <li><strong>মিলিয়ে দেখুন:</strong> স্লাইডার এক জরিপ থেকে অন্য জরিপে আবছা-স্পষ্ট করে; পুরো পর্দার বোতাম বাকি সব সরিয়ে দেয়।</li>
+          <li><strong>আমার জমি পুরোনো কোন দাগে?</strong> এই ম্যাপের যে কোনো দাগের ভেতরে চাপুন। অ্যাপ নিচের অন্য জরিপের দাগ খুঁজে রং করে দেখায়,
+            আর জানায় আপনার দাগের কত অংশ কোন দাগে (শতাংশ ও শতক) এবং তা ওই দাগের কত অংশ। ✎ লেখায় চেপে পুরোনো দাগ নম্বর দিন, তারপর
+            <span class="ui">রাখুন</span> চাপলে দাগগুলো দুই ম্যাপেই সেভ হয় (Undo চাপলে ফেরে), নয়তো <span class="ui">বাদ দিন</span>। রং করা দাগগুলো ছাপা রেখার সাথে মিলিয়ে দেখুন।</li>
+          <li><strong>রিপোর্ট:</strong> ওপরের ডানের PDF বোতাম থেকে <span class="ui">পর্দায় যা দেখছেন, শুধু তার PDF</span> (এক পাতা), অথবা পুরো রিপোর্ট:
+            সেটি জানতে চায় কোন জরিপ ও কোন দাগ রাখবেন, প্রতি জরিপের নকশা ও মূল ম্যাপের অংশ রাখবেন কি না, আর উপজেলা ও জেলা। PDF-এ থাকে শিটের তথ্য,
+            নির্দিষ্ট স্কেলে নকশা (A4-এ ১০০% মাপে প্রিন্ট করলে ঠিক থাকে), কোন দাগ কোন দাগে পড়েছে তার ছোট তালিকা, প্রতি জরিপের দাগ জমি ও বাহুর মাপসহ,
+            অন্য জরিপের রেখাসহ স্ক্যান, এবং মিলের পুরো তালিকা।</li>
+          <li><strong>দুই ম্যাপ:</strong> <span class="ui">দুই ম্যাপ</span> চাপলে প্রথম ম্যাপ ওপরে, অন্যটি নিচে দেখায় (<span class="ui">এক পর্দায় মেলান (সহজ)</span> চাপলে ফেরে)।
+            সেখানে আরও মিল-বিন্দু দিন (ওপরের ম্যাপে <span class="ui">চিহ্ন দিন</span>, নিচে একই জায়গায় <span class="ui">এখানে বসান</span>; দাগের কাছাকাছি বিভিন্ন দিকে তিন-চারটি দিলে
+            আরও ভালো মেলে, আর কোনো বিন্দু বাকিগুলোর সাথে না মিললে অ্যাপ জানায়); <span class="ui">অনুসরণ</span> চালু থাকলে দুই ম্যাপ একসাথে সরে; প্রতিটি জরিপের দাগ
+            নিজের রঙে দেখায় (সিএস লাল, এসএ কমলা, আরএস সবুজ, বিএস নীল); নিচের ম্যাপের ওপরের <span class="ui">+</span> তৃতীয় জরিপ যোগ করে; আর লেয়ার বোতাম নিচের
+            জরিপের পুরো ম্যাপ ওপরের ম্যাপে বসায় (<span class="ui">পরিষ্কার</span>, <span class="ui">অস্বচ্ছতা</span>, <span class="ui">এই ম্যাপ ফিকে</span>)।</li>
         </ol>
         <div class="tip-box"><strong>আনুমানিক তুলনা, অফিসিয়াল পেন্টাগ্রাফ নয়।</strong> পুরোনো ম্যাপ হাতে আঁকা: বিন্দুর কাছে মিল ভালো,
-          দূরে সরে যায়। নামজারি, বিরোধ বা আদালতের কাজে লাইসেন্সধারী আমিন (সার্ভেয়ার) ও আপনার ভূমি অফিসের সাহায্য নিন।</div>
+          দূরে সরে যায়; এক জায়গা থেকে চোখে মেলালে আরও আনুমানিক (রিপোর্টে তা লেখা থাকে)। নামজারি, বিরোধ বা আদালতের কাজে লাইসেন্সধারী আমিন (সার্ভেয়ার) ও আপনার ভূমি অফিসের সাহায্য নিন।</div>
 
         <h3>১২. দাগ ভাগ (বাটোয়ারা)</h3>
         <p>মাপা একটি দাগ বেছে <span class="ui">দাগ ভাগ করুন (বাটোয়ারা)</span> (<span class="ui">Pro</span>)-এ ট্যাপ করুন।
