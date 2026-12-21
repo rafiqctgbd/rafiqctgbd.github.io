@@ -921,6 +921,7 @@
           <li><a href="#g-divide">&nbsp;&nbsp;12. Divide a plot</a></li>
           <li><a href="#g-deeds">&nbsp;&nbsp;13. Deed records</a></li>
           <li><a href="#g-partition">&nbsp;&nbsp;14. Partition by dag</a></li>
+          <li><a href="#g-digitise">&nbsp;&nbsp;15. Digitise the whole map</a></li>
           <li><a href="#units">Land Units</a></li>
           <li><a href="#faq">Questions</a></li>
           <li><a href="#terms">Terms of Service</a></li>
@@ -1072,6 +1073,11 @@
           <span class="ui">Original</span>, <span class="ui">Clean</span>, <span class="ui">Dark lines</span>, <span class="ui">Black &amp; white</span> and <span class="ui">Night</span>, with <span class="ui">Brightness</span> and
           <span class="ui">Contrast</span>. Clean turns dark, old paper white and keeps the lines, dag numbers and coloured notes. Your choice is
           remembered for every map. It changes only how the map looks: measurements and reports stay the same.</div>
+        <div class="tip-box"><strong>Writing on the map:</strong> ⋮ menu › <span class="ui">Writing on the map</span> shows each dag's area under its number
+          (decimal, katha, bigha, sq ft or acre), makes the writing smaller or larger, puts side lengths on the line, outside or inside the dag, and can
+          also show each side in feet, links or metres. Only the screen changes: measurements, the PDF and exports stay as they are. To set one dag
+          apart, select it and tap <span class="ui">Colour and hatch</span>: a colour, a fill or a hatch (diagonal, cross, lines, dots), or
+          <span class="ui">Mark as road</span>; you can also hide that dag's lengths and area on the map. The colour and hatch go into the PDF too, and Undo brings back the old look.</div>
         <div class="tip-box"><strong>Feet and inches:</strong> lengths show as 8′ 6″ by default. Settings ›
           <span class="ui">Length format</span> switches to decimal feet (8.50 ft).</div>
         <div class="tip-box"><strong>Made a mistake?</strong> Undo and Redo at the top of the screen reverse any
@@ -1140,6 +1146,8 @@
           <li><strong>Plot table (CSV):</strong> ⋮ menu › <span class="ui">Export plot table (Excel, CSV)…</span>
             (<span class="ui">Pro</span>) saves one row per plot: area in every unit, kani–gonda, perimeter,
             sides, recorded area and difference, with a total. It opens in Excel, Google Sheets or LibreOffice, Bengali included.</li>
+          <li><strong>Corner coordinates (CSV):</strong> ⋮ menu › <span class="ui">Export corner coordinates (CSV)…</span>
+            (<span class="ui">Pro</span>) saves every corner of your plots with its coordinates in feet and metres, for a spreadsheet or a surveyor's own software.</li>
           <li><strong>DXF:</strong> ⋮ menu › <span class="ui">Export DXF…</span> saves the plots for AutoCAD and other CAD software
             (units: ground inches, the same as the official Mouza DWG drawings).</li>
           <li><strong>Bring outlines in:</strong> ⋮ menu › <span class="ui">Bring outlines in (KML, DXF)</span> adds the closed outlines in a file
@@ -1320,6 +1328,9 @@
           <li><strong>Smart layouts:</strong> tap <span class="ui">Smart layouts: compare ready designs</span> to see up to 10 ready layouts for your
             shares, best first: strips each way, two rows of blocks, with or without a road. Each has a small picture, a shape mark out of 100 (how close the
             parts are to well-proportioned rectangles) and the frontage. Tap one to see it on the map. In every layout each part gets exactly its share.</li>
+          <li><strong>Draw a line:</strong> tap <span class="ui">Draw a line</span> at the top instead of <span class="ui">By shares</span>. Move the map: the cut line
+            passes through the crosshair. Choose its direction (west–east, north–south or along a side), turn it or move it in fine steps, and both parts'
+            areas change as you go. Or type part 1's area in decimals and tap <span class="ui">Place line</span>.</li>
           <li><strong>Names:</strong> type them separated by commas, such as <span class="ui">Rahim, Karim</span> (optional). They show on the parts and in the PDF.</li>
           <li>The parts show on the map in colour, each with its area in decimal, katha and kani–gonda. If a part would
             fall into two pieces (an L- or U-shaped plot), the app says so: choose another direction.</li>
@@ -1372,6 +1383,29 @@
         </ol>
         <div class="tip-box"><strong>A proposal to agree on, not a deed.</strong> The areas are estimates. A separate khatian (mutation) usually needs a
           partition deed (<span class="bn" lang="bn">বণ্টননামা</span>) registered at the sub-registry office.</div>
+
+        <h3 id="g-digitise">15. Digitise the whole map</h3>
+        <p>⋮ menu › <span class="ui">Digitise the whole map</span> (<span class="ui">Pro</span>) finds the outline of every dag on the map at once.
+          It needs a phone with about 6 GB RAM or more; on a smaller phone the item is greyed out with the reason, and Smart Trace (section 4)
+          measures dag by dag on every phone.</p>
+        <ol>
+          <li>Tap <span class="ui">Start</span> and keep the app open. A whole sheet takes a minute or two on a phone with 8 GB RAM, longer on a slower one;
+            you can cancel it. Dags you drew yourself stay as they are.</li>
+          <li>The <span class="ui">Digital map</span> card shows how many dags were found and how many have a number. Switch between
+            <span class="ui">Scan</span>, <span class="ui">Both</span>, <span class="ui">Drawing</span> and <span class="ui">Before–after</span>; in
+            <span class="ui">Both</span>, a slider fades the map image (<span class="ui">Map faint</span> … <span class="ui">Map full</span>), remembered for each map.
+            The <span class="ui">Digital</span> button on the right of the map opens the card again.</li>
+          <li><span class="ui">Number the dags</span> takes you from dag to dag: type the number written on the map. <span class="ui">List of dags</span> shows them all.</li>
+          <li><strong>Optional:</strong> <span class="ui">Read numbers from the map (test)</span> suggests each dag's number. It is off at first and reads only about
+            half of them right. Small dags often carry only the last digits (99 for 2799); the app completes them from the dags around. Check every
+            suggestion before you save it.</li>
+          <li>Side lengths on digitised dags are hidden, so the whole sheet stays readable; the dag you select always shows its lengths. Turn them on with
+            <span class="ui">Side lengths on digitised dags</span> in the card or in ⋮ › <span class="ui">Writing on the map</span>.</li>
+          <li><span class="ui">Remove digitised dags…</span> takes them off in one step: only those without a number, or all of them. Undo brings them back.</li>
+          <li>Files of a whole digitised map (more than 20 digitised dags: DXF, CSV, PDF, KMZ) are <span class="ui">Pro</span>, or one short ad each time.</li>
+        </ol>
+        <div class="tip-box"><strong>Check it against the scan.</strong> The app follows the printed lines. Where a line is broken or faint, a dag can be joined
+          to its neighbour or split in two. Where it matters, compare with the scan and fix the dag by hand or with Smart Trace.</div>
       </section>
 
       <section id="units">
@@ -1400,6 +1434,11 @@
 
       <section id="faq" class="faq">
         <h2><span class="ico">❓</span> Questions</h2>
+        <details>
+          <summary>Why is "Digitise the whole map" greyed out on my phone?</summary>
+          <p>Finding every dag of a sheet at once needs a lot of memory, so it runs on phones with about 6 GB RAM or more. On a phone with less it
+            could freeze or close the app, so it stays off and says why. Smart Trace measures dag by dag and works on every phone.</p>
+        </details>
         <details>
           <summary>"Preview unavailable: the map server has a problem right now"</summary>
           <p>The server that hosts the scanned maps sometimes fails for a while. The app already retries; wait a few
@@ -1713,6 +1752,11 @@
         <div class="tip-box"><strong>দূরত্বের লাইন:</strong> বিন্দু বসানোর সময় শেষ বিন্দু থেকে ক্রসহেয়ারের দূরত্ব পাশে দেখায়। <span class="ui">দূরত্ব</span> টুলে দুটি বিন্দু যোগ করে <span class="ui">লাইন সেভ</span> চাপুন: মাপসহ লাইনটি ম্যাপে থেকে যায়। এর প্রান্ত দাগের কোণ ও বাহুতে বসে যায়। এক কোণ থেকে উল্টো দিকের কোণে লাইন টেনে কর্ণও মাপা যায়। রাখা লাইনে চাপলে মাপ আবার দেখায়, মোছাও যায়; প্রান্ত চেপে ধরে টানলে সরে।</div>
         <div class="tip-box"><strong>স্মার্ট ট্রেস (বিটা):</strong> প্রতিটি কোণ বসানোর বদলে ক্রসহেয়ার দাগের ভেতরের ফাঁকা কাগজে রেখে <span class="ui">স্মার্ট ট্রেস</span> চাপুন, বা সেখানে লং-প্রেস করুন। অ্যাপ ছাপা সীমানা রেখা অনুসরণ করে প্রায় ৩ সেকেন্ডে রেখার <strong>ঠিক মাঝখান</strong> দিয়ে খসড়া আউটলাইন আঁকে; আগে মাপা পাশের দাগের কাছের কোণ সেই কোণেই মিলে যায়, ফলে পাশের দাগের সীমানা এক থাকে। জুম করে দেখুন প্রতিটি কোণ রেখার মাঝখানে আছে কিনা আর সোজা বাহুতে বাড়তি কোণ নেই তো; ভুল কোণ সরান, তারপর <span class="ui">শেষ</span>-এ ট্যাপ করুন। কাছ থেকে দেখলে দাগের রং হালকা হয়ে যায়, তাই সীমানার নিচে পুরো রেখা দেখা যায়। রেখা ভাঙা বা অস্পষ্ট হলে অ্যাপ তা জানায় এবং সেই দাগ হাতে আঁকতে হয়। সেটিংসে এটি বন্ধ করা যায়, বা ম্যাপের <span class="ui">স্মার্ট ট্রেস</span> লেবেলে ডাবল-ট্যাপ করুন।</div>
         <div class="tip-box"><strong>ম্যাপ স্পষ্ট করুন:</strong> ম্যাপের ওপরে ডানের স্লাইডার বোতাম খোলে <span class="ui">মূল</span>, <span class="ui">পরিষ্কার</span>, <span class="ui">গাঢ় রেখা</span>, <span class="ui">সাদা-কালো</span> ও <span class="ui">রাতের</span>, সাথে <span class="ui">উজ্জ্বলতা</span> ও <span class="ui">কনট্রাস্ট</span>। পরিষ্কার পুরোনো কালচে কাগজ সাদা করে, রেখা, দাগ নম্বর ও রঙিন লেখা রেখে দেয়। পছন্দটি সব ম্যাপের জন্য মনে থাকে। শুধু দেখার ধরন বদলায়; মাপ ও রিপোর্ট একই থাকে।</div>
+        <div class="tip-box"><strong>ম্যাপের লেখা:</strong> ⋮ মেনু › <span class="ui">ম্যাপের লেখা</span> প্রতিটি দাগের নম্বরের নিচে ক্ষেত্রফল দেখায়
+          (শতক, কাঠা, বিঘা, বর্গফুট বা একর), লেখা ছোট-বড় করে, বাহুর মাপ লাইনের ওপর, দাগের বাইরে বা ভেতরে বসায়, আর চাইলে প্রতিটি বাহু ফুট, লিংক বা মিটারেও দেখায়।
+          শুধু পর্দার লেখা বদলায়: মাপ, PDF ও এক্সপোর্ট যেমন ছিল তেমনই থাকে। কোনো দাগ আলাদা করে দেখাতে দাগটি বেছে <span class="ui">রং ও হ্যাচ</span> চাপুন:
+          একটি রং, পুরো রং বা হ্যাচ (কোণাকুণি, ক্রস, আড়াআড়ি, বিন্দু), অথবা <span class="ui">রাস্তা হিসেবে চিহ্নিত করুন</span>; চাইলে ম্যাপে ওই দাগের বাহুর মাপ ও
+          ক্ষেত্রফল লুকানো যায়। রং ও হ্যাচ PDF রিপোর্টেও যায়, আর Undo চাপলে আগের মতো হয়।</div>
         <div class="tip-box"><strong>ফুট ও ইঞ্চি:</strong> দৈর্ঘ্য ডিফল্টভাবে ৮′ ৬″ আকারে দেখায়। সেটিংস › <span class="ui">দৈর্ঘ্যের ফরম্যাট</span> দিয়ে দশমিক ফুটে (৮.৫০ ফুট) বদলানো যায়।</div>
         <div class="tip-box"><strong>ভুল হয়ে গেছে?</strong> পর্দার ওপরের Undo ও Redo যেকোনো পরিবর্তন ফেরায়, মুছে ফেলা কোণ বা দাগও। আউটলাইন নিজেকে কেটে গেলে অ্যাপ সতর্ক করে, কারণ তখন আয়তনের কোনো অর্থ থাকে না।</div>
 
@@ -1738,6 +1782,8 @@
           <li><strong>আগে দেখে নিন:</strong> জমির টুল, তুলনামূলক নকশা ও দাগ ভাগে <span class="ui">PDF দেখুন</span> চাপলে শেয়ার করার আগেই পাতাগুলো দেখা যায়। দেখা ফ্রি।</li>
           <li><strong>ব্যাকআপ:</strong> সেটিংস › <span class="ui">ম্যাপ ও দাগের ব্যাকআপ</span> প্রতিটি ম্যাপ, দাগ ও গুগল ম্যাপ আউটলাইনসহ একটি ফাইল সংরক্ষণ করে। নতুন ফোনে <span class="ui">ব্যাকআপ থেকে রিস্টোর</span> সেগুলো ফিরিয়ে আনে; ফোনে যা আগে থেকে আছে তার কিছুই মোছা হয় না। সেভ করার পর ফাইলটি আবার পড়ে যাচাই হয়; পুরোটা লেখা না গেলে (কার্ড ভর্তি বা সংযোগ কেটে গেলে) ফাইলটি মুছে অ্যাপ তা জানায়।</li>
           <li><strong>দাগের তালিকা (CSV):</strong> ⋮ মেনু › <span class="ui">দাগের তালিকা এক্সপোর্ট (Excel, CSV)…</span> (<span class="ui">Pro</span>) প্রতিটি দাগের এক সারি সংরক্ষণ করে: সব এককে জমি, কানি–গণ্ডা, পরিসীমা, বাহু, রেকর্ডের জমি ও পার্থক্য, শেষে মোট। এক্সেল, গুগল শিটস বা লিব্রেঅফিসে খোলে, বাংলাসহ।</li>
+          <li><strong>কোণের স্থানাঙ্ক (CSV):</strong> ⋮ মেনু › <span class="ui">কোণের স্থানাঙ্ক এক্সপোর্ট (CSV)…</span>
+            (<span class="ui">Pro</span>) দাগগুলোর প্রতিটি কোণ ফুট ও মিটারে স্থানাঙ্কসহ সেভ করে, স্প্রেডশিট বা সার্ভেয়ারের নিজের সফটওয়্যারের জন্য।</li>
           <li><strong>DXF:</strong> ⋮ মেনু › <span class="ui">DXF এক্সপোর্ট…</span> অটোক্যাড ও অন্যান্য ক্যাড সফটওয়্যারের জন্য দাগগুলো সংরক্ষণ করে (একক: ভূমির ইঞ্চি, অফিসিয়াল মৌজা DWG ড্রয়িংয়ের মতোই)।</li>
           <li><strong>আউটলাইন আনা:</strong> ⋮ মেনু › <span class="ui">আউটলাইন আনুন (KML, DXF)</span> ফাইলের বন্ধ আউটলাইনগুলো দাগ হিসেবে যোগ করে। DXF (ভূমির ইঞ্চিতে, এক্সপোর্টের মতো) ম্যাপের স্কেলে লেবেলসহ বসে; KML বা KMZ-এর জন্য আগে ম্যাপটি স্যাটেলাইট ম্যাপে বসাতে হয়। একবার Undo চাপলে সব ফেরে।</li>
           <li><strong>যাচাই:</strong> ⋮ মেনু › <span class="ui">যাচাই</span> আপনার দাগগুলোকে আপনার আগে থেকে জানা আয়তনের সাথে (যেমন দলিল বা অটোক্যাড থেকে) মেলায় এবং পার্থক্য দেখায়।</li>
@@ -1863,6 +1909,9 @@
           <li><strong>স্মার্ট নকশা:</strong> <span class="ui">স্মার্ট নকশা: তৈরি প্যাটার্ন তুলনা করুন</span> চাপলে আপনার অংশ অনুযায়ী ১০টি পর্যন্ত তৈরি নকশা
             দেখায়, সেরাটি আগে: দুই দিকের ফালি, ২ সারি ব্লক, রাস্তা রেখে বা ছাড়া। প্রতিটির ছোট ছবি, ১০০-তে আকৃতি মান (ভাগগুলো কতটা সুষম চতুর্ভুজের মতো)
             ও ফ্রন্টেজ থাকে। একটিতে ট্যাপ করলে ম্যাপে দেখায়। প্রতিটি নকশায় প্রতি ভাগ ঠিক তার অংশের জমি পায়।</li>
+          <li><strong>লাইন টেনে:</strong> ওপরে <span class="ui">অংশ অনুযায়ী</span>-র বদলে <span class="ui">লাইন টেনে</span> চাপুন। ম্যাপ সরান: ভাগের লাইন
+            ক্রসহেয়ারের ওপর দিয়ে যায়। লাইনের দিক বেছে নিন (আড়াআড়ি, লম্বালম্বি বা কোনো বাহু ধরে), অল্প অল্প ঘোরান বা সরান, আর দুই ভাগের জমি সাথে সাথে
+            বদলাতে দেখুন। অথবা ভাগ ১-এর জমি শতকে লিখে <span class="ui">লাইন বসান</span> চাপুন।</li>
           <li><strong>নাম:</strong> চাইলে কমা দিয়ে নাম লিখুন, যেমন <span class="ui">রহিম, করিম</span>। ভাগের গায়ে ও PDF-এ নাম দেখায়।</li>
           <li>ভাগগুলো ম্যাপে রঙে দেখায়, প্রতিটির জমি শতক, কাঠা ও কানি–গণ্ডায়। কোনো ভাগ দুই টুকরো হয়ে গেলে (L বা U আকারের দাগে)
             অ্যাপ জানায়: অন্য দিক বেছে নিন।</li>
@@ -1901,6 +1950,28 @@
           <li><strong>রিপোর্ট:</strong> PDF-এ থাকে প্রত্যেকের জমির তফসিল ও চৌহদ্দি, টাকার হিসাব ও নকশা, আর মালিক ও দুজন সাক্ষীর সইয়ের ঘর। ওপরের <span class="ui">সংরক্ষণ</span> চাপলে বণ্টনটি ফোনে ও ব্যাকআপে থাকে।</li>
         </ol>
         <div class="tip-box"><strong>একমত হওয়ার প্রস্তাব, দলিল নয়।</strong> মাপ আনুমানিক। আলাদা খতিয়ান (নামজারি) করতে সাধারণত সাব-রেজিস্ট্রি অফিসে নিবন্ধিত বণ্টননামা লাগে।</div>
+
+        <h3>১৫. পুরো ম্যাপ ডিজিটাল করা</h3>
+        <p>⋮ মেনু › <span class="ui">পুরো ম্যাপ ডিজিটাল করুন</span> (<span class="ui">Pro</span>) একবারে ম্যাপের প্রতিটি দাগের সীমানা খুঁজে বের করে।
+          এর জন্য প্রায় ৬ GB বা বেশি RAM-এর ফোন লাগে; ছোট ফোনে অপশনটি কারণসহ ধূসর থাকে, আর স্মার্ট ট্রেস (অংশ ৪) সব ফোনেই দাগ ধরে ধরে মাপে।</p>
+        <ol>
+          <li><span class="ui">শুরু করুন</span> চাপুন, অ্যাপ খোলা রাখুন। ৮ GB RAM-এর ফোনে পুরো শিটে এক-দুই মিনিট লাগে, ধীর ফোনে বেশি; মাঝপথে বাতিল করা যায়।
+            আপনার নিজের আঁকা দাগ যেমন আছে তেমনই থাকে।</li>
+          <li><span class="ui">ডিজিটাল নকশা</span> কার্ডে দেখায় কতগুলো দাগ পাওয়া গেল আর কতগুলোতে নম্বর দেওয়া হয়েছে। <span class="ui">স্ক্যান</span>,
+            <span class="ui">দুটোই</span>, <span class="ui">শুধু নকশা</span> ও <span class="ui">আগে–পরে</span>-এর মধ্যে বদলান; <span class="ui">দুটোই</span>-তে একটি
+            স্লাইডার নিচের ম্যাপ হালকা করে (<span class="ui">ম্যাপ হালকা</span> … <span class="ui">ম্যাপ পুরো</span>), প্রতিটি ম্যাপের জন্য মনে থাকে।
+            ম্যাপের ডানের <span class="ui">ডিজিটাল</span> বোতাম কার্ডটি আবার খোলে।</li>
+          <li><span class="ui">দাগ নম্বর দিন</span> একটির পর একটি দাগে নিয়ে যায়: ম্যাপে যে নম্বর লেখা আছে তা লিখুন। <span class="ui">দাগের তালিকা</span>-য় সবগুলো দেখায়।</li>
+          <li><strong>চাইলে:</strong> <span class="ui">ম্যাপ থেকে নম্বর পড়ুন (পরীক্ষামূলক)</span> প্রতিটি দাগের নম্বর প্রস্তাব করে। শুরুতে এটি বন্ধ থাকে,
+            আর মোটামুটি অর্ধেক নম্বর ঠিক পড়ে। ছোট দাগে প্রায়ই শুধু শেষের অঙ্ক লেখা থাকে (২৭৯৯-এর জায়গায় ৯৯); অ্যাপ আশপাশের দাগ দেখে পুরো নম্বর বানায়।
+            সেভ করার আগে প্রতিটি প্রস্তাব মিলিয়ে নিন।</li>
+          <li>ডিজিটাল দাগের বাহুর মাপ লুকানো থাকে, যাতে পুরো শিট পরিষ্কার দেখায়; বেছে নেওয়া দাগের মাপ সবসময় দেখায়। কার্ডে বা ⋮ › <span class="ui">ম্যাপের লেখা</span>-য়
+            <span class="ui">ডিজিটাল দাগের বাহুর মাপ</span> চালু করলে দেখা যায়।</li>
+          <li><span class="ui">ডিজিটাল দাগ মুছুন…</span> এক ধাপে সরিয়ে দেয়: শুধু নম্বর ছাড়া দাগ, বা সবগুলো। Undo চাপলে ফিরে আসে।</li>
+          <li>পুরো ডিজিটাল ম্যাপের ফাইল (২০টির বেশি ডিজিটাল দাগ: DXF, CSV, PDF, KMZ) <span class="ui">Pro</span>, নয়তো প্রতিবার একটি ছোট বিজ্ঞাপন।</li>
+        </ol>
+        <div class="tip-box"><strong>স্ক্যানের সাথে মিলিয়ে নিন।</strong> অ্যাপ ছাপা রেখা ধরে চলে। কোথাও রেখা ভাঙা বা ঝাপসা হলে একটি দাগ পাশের দাগের সাথে জুড়ে যেতে
+          বা দুই ভাগ হয়ে যেতে পারে। জরুরি কাজে স্ক্যানের সাথে মিলিয়ে দাগটি হাতে বা স্মার্ট ট্রেসে ঠিক করুন।</div>
       </section>
 
       <section id="bn-units">
@@ -1926,6 +1997,11 @@
 
       <section id="bn-faq" class="faq">
         <h2><span class="ico">❓</span> প্রশ্নোত্তর</h2>
+        <details>
+          <summary>আমার ফোনে "পুরো ম্যাপ ডিজিটাল করুন" ধূসর কেন?</summary>
+          <p>একবারে শিটের সব দাগ খুঁজতে অনেক মেমরি লাগে, তাই এটি প্রায় ৬ GB বা বেশি RAM-এর ফোনে চলে। কম মেমরির ফোনে অ্যাপ আটকে বা বন্ধ হয়ে যেতে পারে,
+            তাই সেখানে এটি কারণসহ বন্ধ থাকে। স্মার্ট ট্রেস দাগ ধরে ধরে মাপে, সব ফোনেই চলে।</p>
+        </details>
         <details>
           <summary>&quot;Preview unavailable: the map server has a problem right now&quot;</summary>
           <p>স্ক্যান করা ম্যাপ যে সার্ভারে আছে তা মাঝে মাঝে কিছুক্ষণের জন্য সমস্যায় পড়ে। অ্যাপ নিজেই আবার চেষ্টা করে; কয়েক মিনিট অপেক্ষা করে Try again-এ ট্যাপ করুন। যে ম্যাপের প্রিভিউ দেখেছেন বা যা ডাউনলোড করেছেন তা তখনও খোলে।</p>
