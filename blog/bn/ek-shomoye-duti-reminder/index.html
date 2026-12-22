@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="bn">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>সকাল ৯টায় দুটি বিল: রিমাইন্ডার অ্যাপ একটি হারিয়ে ফেলে কেন, আর কী দেখে অ্যাপ বাছবেন</title>
+  <meta name="description" content="একই মিনিটে দুটি রিমাইন্ডার থাকলে অনেক অ্যাপ শুধু নতুনটা দেখায়, এক চাপে দুটিই থামায়, বা উত্তর না দেওয়া অ্যালার্ম হারিয়ে যায়। দুই মিনিটে নিজের অ্যাপ পরীক্ষা করার উপায়, আর ঠিকঠাক অ্যাপ কী করে।">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://mohammadrafiqulislam.com/blog/bn/ek-shomoye-duti-reminder/">
+  <meta property="og:title" content="সকাল ৯টায় দুটি বিল: রিমাইন্ডার অ্যাপ একটি হারিয়ে ফেলে কেন, আর কী দেখে অ্যাপ বাছবেন">
+  <meta property="og:description" content="একই মিনিটের রিমাইন্ডারে অ্যাপ কেন ভুল করে, দুই মিনিটের পরীক্ষা, আর কী দেখে অ্যাপ বাছবেন।">
+  <meta property="og:image" content="https://mohammadrafiqulislam.com/assets/og/bn-ek-shomoye-duti-reminder.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="সকাল ৯টায় দুটি বিল: রিমাইন্ডার অ্যাপ একটি হারিয়ে ফেলে কেন, আর কী দেখে অ্যাপ বাছবেন">
+  <meta property="og:site_name" content="SixSeasons Labs">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://mohammadrafiqulislam.com/blog/bn/ek-shomoye-duti-reminder/">
+  <link rel="alternate" hreflang="bn" href="https://mohammadrafiqulislam.com/blog/bn/ek-shomoye-duti-reminder/">
+  <link rel="alternate" hreflang="en" href="https://mohammadrafiqulislam.com/blog/en/two-reminders-same-time/">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&family=Noto+Sans+Bengali:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :lang(bn), .bn-text { font-family: 'Noto Sans Bengali', 'DM Sans', sans-serif; }
+    h1:lang(bn), h2:lang(bn), h3:lang(bn), h4:lang(bn) { font-family: 'Noto Sans Bengali', 'Syne', sans-serif; font-weight: 700; }
+
+    /* A11y: WCAG 2.2 (2.5.8) minimum target size 24x24 for standalone controls */
+    nav a, .breadcrumb a, .footer-links a, footer a, .lang-switch a, .btn, .lang-card {
+      min-height: 24px;
+      display: inline-flex;
+      align-items: center;
+    }
+    nav a, .breadcrumb a, footer a { padding-block: 4px; padding-inline: 6px; min-width: 24px; justify-content: center; }
+    .lang-card { display: block; }
+  </style>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #0ea5e9;
+      --accent-hover: #38bdf8;
+      --border: rgba(255, 255, 255, 0.08);
+      --success: #10b981;
+      --green: #10b981;
+      --android: #3DDC84;
+      --bn: #f59e0b;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { overflow-x: hidden; max-width: 100%; scroll-behavior: smooth; }
+
+    body {
+      font-family: 'DM Sans', 'Segoe UI', 'Noto Sans Bengali', system-ui, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    .container { max-width: 1200px; margin: auto; padding: 0 24px; width: 100%; }
+    .container-narrow { max-width: 780px; margin: auto; padding: 0 24px; width: 100%; }
+
+    section { padding: 80px 0; }
+
+    nav {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: rgba(15, 23, 42, 0.95);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+      z-index: 1000;
+    }
+
+    nav .container { height: 70px; display: flex; justify-content: space-between; align-items: center; }
+
+    .logo { font-family: 'Syne', sans-serif; font-weight: 800; font-size: 1.35rem; color: var(--text); letter-spacing: -0.5px; text-decoration: none; }
+    .logo span { color: var(--accent); }
+
+    nav ul { display: flex; list-style: none; align-items: center; }
+    nav a { color: var(--muted); text-decoration: none; margin-left: 28px; font-weight: 500; font-size: 0.95rem; transition: color 0.2s; }
+    nav a:hover, nav a.active { color: var(--accent); }
+
+    .lang-pill {
+      display: inline-block;
+      margin-left: 28px;
+      padding: 5px 12px;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+    }
+    .lang-pill a { margin: 0 4px; }
+
+    .nav-toggle { display: none; background: none; border: none; cursor: pointer; padding: 6px; flex-direction: column; gap: 5px; }
+    .nav-toggle span { display: block; width: 24px; height: 2px; background: var(--text); border-radius: 2px; transition: transform 0.25s ease, opacity 0.25s ease; }
+    .nav-toggle.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+    .nav-toggle.open span:nth-child(2) { opacity: 0; }
+    .nav-toggle.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+    @media (max-width: 640px) {
+      .nav-toggle { display: flex; }
+      nav ul { display: flex; flex-direction: column; position: absolute; top: 70px; left: 0; width: 100%; background: rgba(15,23,42,0.98); border-bottom: 1px solid var(--border); max-height: 0; overflow: hidden; transition: max-height 0.25s ease; }
+      nav ul.open { max-height: 400px; }
+      nav ul li { width: 100%; }
+      nav a { margin: 0; padding: 14px 24px; display: block; border-bottom: 1px solid var(--border); }
+      .lang-pill { margin: 14px 24px; }
+    }
+
+    h1, h2, h3, h4 { font-family: 'Syne', sans-serif; font-weight: 700; letter-spacing: -0.5px; }
+
+    .btn { display: inline-flex; align-items: center; gap: 8px; padding: 13px 26px; border-radius: 10px; font-weight: 600; font-size: 0.95rem; text-decoration: none; border: none; cursor: pointer; transition: all 0.2s; }
+    .btn-primary { background: var(--accent); color: #fff; }
+    .btn-primary:hover { background: var(--accent-hover); }
+    .btn-secondary { background: transparent; color: var(--text); border: 1px solid var(--border); }
+    .btn-secondary:hover { border-color: var(--accent); color: var(--accent); }
+    .btn-play { background: #fff; color: var(--bg); }
+    .prose a.btn-play, a.btn-play { color: var(--bg); border-bottom: none; }
+    .btn-play:hover { background: #e2e8f0; }
+    .btn-group { display: flex; flex-wrap: wrap; gap: 14px; }
+
+    .eyebrow { display: inline-flex; align-items: center; gap: 8px; color: var(--accent); font-weight: 600; font-size: 0.85rem; letter-spacing: 0.5px; text-transform: uppercase; margin-bottom: 16px; }
+    .eyebrow.bn-eyebrow { color: var(--bn); }
+
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 28px; }
+
+    footer { padding: 50px 0 40px; text-align: center; border-top: 1px solid var(--border); }
+    footer a { color: var(--muted); text-decoration: none; margin: 0 12px; font-size: 0.9rem; }
+    footer a:hover { color: var(--accent); }
+    footer p { color: var(--muted); font-size: 0.85rem; margin-top: 18px; }
+
+    .back-to-top { position: fixed; bottom: 24px; right: 24px; width: 44px; height: 44px; border-radius: 50%; background: var(--accent); color: #fff; border: none; font-size: 1.1rem; cursor: pointer; opacity: 0; pointer-events: none; transition: opacity 0.2s, transform 0.2s; z-index: 900; }
+    .back-to-top.visible { opacity: 1; pointer-events: auto; }
+    .back-to-top:hover { background: var(--accent-hover); }
+
+    /* ── Blog hub / listing ─────────────────────── */
+    .blog-hero { padding: 140px 0 60px; background: radial-gradient(circle at top right, rgba(14, 165, 233, 0.1), transparent 45%); }
+    .blog-hero h1 { font-size: clamp(2rem, 5vw, 3rem); margin-bottom: 18px; }
+    .blog-hero p { color: var(--muted); font-size: 1.05rem; max-width: 640px; }
+
+    .lang-choice-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 40px; }
+    @media (max-width: 700px) { .lang-choice-grid { grid-template-columns: 1fr; } }
+    .lang-card { background: var(--card); border: 1px solid var(--border); border-radius: 18px; padding: 32px; text-decoration: none; display: block; transition: border-color 0.2s, transform 0.2s; }
+    .lang-card:hover { border-color: var(--accent); transform: translateY(-3px); }
+    .lang-card h2 { color: var(--text); font-size: 1.4rem; margin-bottom: 10px; }
+    .lang-card p { color: var(--muted); font-size: 0.92rem; }
+    .lang-card .flag { font-size: 1.8rem; margin-bottom: 12px; display: block; }
+
+    .pillar-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 18px; margin-top: 20px; }
+    .pillar-card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 22px; }
+    .pillar-card h3 { font-size: 1rem; color: var(--text); margin-bottom: 8px; }
+    .pillar-card p { color: var(--muted); font-size: 0.87rem; }
+
+    .article-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 24px; margin-top: 36px; }
+    .article-card { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 26px; text-decoration: none; display: flex; flex-direction: column; gap: 12px; transition: border-color 0.2s, transform 0.2s; }
+    .article-card:hover { border-color: var(--accent); transform: translateY(-3px); }
+    .article-tag { display: inline-block; width: fit-content; background: rgba(14,165,233,0.12); color: var(--accent-hover); font-size: 0.72rem; font-weight: 700; letter-spacing: 0.4px; text-transform: uppercase; padding: 4px 10px; border-radius: 999px; }
+    .article-card h3 { color: var(--text); font-size: 1.15rem; line-height: 1.35; }
+    .article-card p { color: var(--muted); font-size: 0.9rem; }
+    .article-meta { color: var(--muted); font-size: 0.78rem; margin-top: auto; padding-top: 6px; border-top: 1px solid var(--border); }
+
+    .coming-soon-note { margin-top: 40px; padding: 18px 22px; border: 1px dashed var(--border); border-radius: 12px; color: var(--muted); font-size: 0.88rem; }
+
+    /* ── Article page ─────────────────────── */
+    .article-header { padding: 150px 0 40px; }
+    .breadcrumb { color: var(--muted); font-size: 0.82rem; margin-bottom: 18px; }
+    .breadcrumb a { color: var(--muted); text-decoration: none; }
+    .breadcrumb a:hover { color: var(--accent); }
+    .article-header h1 { font-size: clamp(1.8rem, 4.5vw, 2.6rem); line-height: 1.25; margin-bottom: 18px; }
+    .article-sub { color: var(--muted); font-size: 1.05rem; margin-bottom: 20px; }
+    .article-meta-row { display: flex; flex-wrap: wrap; gap: 16px; color: var(--muted); font-size: 0.85rem; }
+
+    .prose { padding: 10px 0 60px; font-size: 1.02rem; }
+    .prose h2 { font-size: 1.5rem; margin: 42px 0 16px; color: var(--text); }
+    .prose h3 { font-size: 1.15rem; margin: 28px 0 12px; color: var(--text); }
+    .prose p { color: #cbd5e1; margin-bottom: 18px; }
+    .prose ul, .prose ol { color: #cbd5e1; margin: 0 0 20px 22px; }
+    .prose li { margin-bottom: 8px; }
+    .prose strong { color: var(--text); }
+    .prose a { color: var(--accent); text-decoration: none; border-bottom: 1px solid rgba(14,165,233,0.35); }
+    .prose a:hover { color: var(--accent-hover); }
+
+    .callout { background: var(--card); border: 1px solid var(--border); border-left: 3px solid var(--accent); border-radius: 12px; padding: 22px 24px; margin: 30px 0; }
+    .callout h4 { font-size: 0.95rem; color: var(--accent); margin-bottom: 8px; }
+    .callout p { color: #cbd5e1; margin-bottom: 0; font-size: 0.95rem; }
+
+    .app-promo { background: linear-gradient(135deg, rgba(167,139,250,0.12), rgba(99,102,241,0.06)); border: 1px solid var(--border); border-radius: 18px; padding: 30px; margin: 36px 0; display: flex; gap: 20px; align-items: center; flex-wrap: wrap; }
+    .app-promo img { width: 60px; height: 60px; border-radius: 14px; flex-shrink: 0; }
+    .app-promo-text h4 { font-size: 1.05rem; margin-bottom: 6px; color: var(--text); }
+    .app-promo-text p { color: var(--muted); font-size: 0.88rem; margin-bottom: 14px; }
+
+    .faq-item { border-bottom: 1px solid var(--border); padding: 18px 0; }
+    .faq-item h3 { font-size: 1rem; color: var(--text); margin-bottom: 8px; }
+    .faq-item p { color: var(--muted); font-size: 0.92rem; margin: 0; }
+
+    .tag-row { display: flex; flex-wrap: wrap; gap: 8px; margin: 30px 0; }
+    .tag-chip { background: var(--card); border: 1px solid var(--border); color: var(--muted); font-size: 0.78rem; padding: 6px 12px; border-radius: 999px; }
+
+    .related-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px; margin-top: 18px; }
+
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "সকাল ৯টায় দুটি বিল: রিমাইন্ডার অ্যাপ একটি হারিয়ে ফেলে কেন, আর কী দেখে অ্যাপ বাছবেন",
+  "description": "একই মিনিটে দুটি রিমাইন্ডার থাকলে অনেক অ্যাপ শুধু নতুনটা দেখায়, এক চাপে দুটিই থামায়, বা উত্তর না দেওয়া অ্যালার্ম হারিয়ে যায়। দুই মিনিটে নিজের অ্যাপ পরীক্ষা করার উপায়, আর ঠিকঠাক অ্যাপ কী করে।",
+  "author": {
+    "@type": "Organization",
+    "name": "SixSeasons Labs"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "SixSeasons Labs"
+  },
+  "datePublished": "2026-12-22",
+  "dateModified": "2026-12-22",
+  "mainEntityOfPage": "https://mohammadrafiqulislam.com/blog/bn/ek-shomoye-duti-reminder/",
+  "image": "https://mohammadrafiqulislam.com/assets/og/bn-ek-shomoye-duti-reminder.png",
+  "inLanguage": "bn"
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "একই মিনিটে দুটি রিমাইন্ডার থাকলে কী হয়?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "অ্যাপের ওপর নির্ভর করে। ভালো রিমাইন্ডার অ্যাপ দুটিই একসাথে দেখায় আর আলাদা করে উত্তর দিতে দেয়। অনেক অ্যাপে দ্বিতীয় অ্যালার্ম প্রথমটিকে সরিয়ে দেয়, একটিতে চাপলে দুটিই থেমে যায়, বা কেউ উত্তর না দিলে অ্যালার্ম থেমে হারিয়ে যায়।"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "একসাথে দুটি রিমাইন্ডার দিয়ে অ্যাপ কীভাবে পরীক্ষা করব?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "দুই-তিন মিনিট পরের একই মিনিটে দুটি রিমাইন্ডার সেট করে ফোন লক করুন। বাজলে দেখুন দুটির নামই আসে কি না, শুধু একটিতে উত্তর দিন, আর দেখুন অন্যটি বাজতে থাকে কি না। পরে অ্যাপের হিস্ট্রিতে দুটিই আছে কি না দেখুন।"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "তাহলে কি রিমাইন্ডারগুলো কয়েক মিনিট পরপর রাখা ভালো?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "আপনার অ্যাপ একবারে একটি অ্যালার্মই ঠিকমতো সামলালে হ্যাঁ: ৯:০০, ৯:০৫, ৯:১০ কখনো মেলে না। যে অ্যাপ একসাথের রিমাইন্ডার এক পর্দায় দেখায়, তাতে দরকার নেই; বরং সব বিল এক সময়ে রাখলে একবারে বসে মেটানো সহজ।"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "একসাথে কয়েকটি কিউ থাকলে NextCue কী করে?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "সবগুলো একটি অ্যালার্ম পর্দায় আসে, প্রতিটির আলাদা সারি ও Done বোতামসহ, আর থাকে সবগুলো একসাথে Done ও Snooze করার বোতাম। ফোন ব্যবহারের সময় প্রতিটির আলাদা ব্যানারের বদলে একটি ব্যানার আসে। উত্তর না দেওয়া কিউ স্নুজ হয়ে আবার বাজে, তারপরও উত্তর না পেলে হিস্ট্রিতে মিস হিসেবে লেখা থাকে।"
+      }
+    }
+  ]
+}
+  </script>
+</head>
+
+<body>
+
+  <nav>
+    <div class="container">
+      <a href="/" class="logo">SixSeasons<span> Labs</span></a>
+      <ul id="navList">
+        <li><a href="/apps/">অ্যাপস</a></li>
+        <li><a href="/blog/bn/" class="active">ব্লগ</a></li>
+        <li><a href="/resume/">রিজিউম</a></li>
+        <li class="lang-pill"><a href="/blog/en/two-reminders-same-time/" lang="en">EN</a> / <a href="#" style="color:var(--text);">BN</a></li>
+      </ul>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="navList">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+<main id="main-content">
+
+  <section class="article-header bn-text" lang="bn">
+    <div class="container-narrow">
+      <div class="breadcrumb"><a href="/">হোম</a> / <a href="/blog/bn/">ব্লগ</a> / বিল ও নবায়ন</div>
+      <span class="article-tag">বিল ও নবায়ন</span>
+      <h1 style="margin-top:14px;">সকাল ৯টায় দুটি বিল: রিমাইন্ডার অ্যাপ একটি হারিয়ে ফেলে কেন, আর কী দেখে অ্যাপ বাছবেন</h1>
+      <p class="article-sub">একই মিনিটের রিমাইন্ডারেই অনেক অ্যাপ চুপচাপ ভুল করে। কী ভুল হয়, দুই মিনিটে নিজের অ্যাপ কীভাবে
+        পরীক্ষা করবেন, আর ঠিকঠাক অ্যাপ দেখতে কেমন।</p>
+      <div class="article-meta-row">
+        <span>লিখেছেন SixSeasons Labs</span>
+        <span>&middot;</span>
+        <span>ডিসেম্বর ২০২৬</span>
+        <span>&middot;</span>
+        <span>৬ মিনিট পড়ার সময়</span>
+      </div>
+      <p style="margin-top:12px;font-size:0.9rem;"><a href="/blog/en/two-reminders-same-time/" lang="en" style="color:var(--accent);">Read in English →</a></p>
+    </div>
+  </section>
+
+  <section class="prose bn-text" lang="bn">
+    <div class="container-narrow">
+
+      <p>মাসের ১ তারিখের সকাল ব্যস্ত। বিদ্যুৎ বিল, ইন্টারনেট বিল আর ডিপিএসের কিস্তি একসাথে, আর তিনটির রিমাইন্ডারই সকাল ৯টায়
+        রেখেছেন, কারণ তখনই বসে টাকা দেন। ৯টায় ফোন বাজল। ইন্টারনেট বিলে Done চাপলেন, দিন চলতে থাকল।</p>
+
+      <p>দুই সপ্তাহ পর বিদ্যুৎ বিলের বিলম্ব মাশুলের নোটিশ এলো। রিমাইন্ডার সেট ছিল, হয়তো বেজেছিলও। শুধু আপনার নজরে আসেনি,
+        কারণ একটি অ্যালার্মে উত্তর দেওয়ার সাথে সাথে বাকিগুলোও চলে গিয়েছিল।</p>
+
+      <h2>একই মিনিট কেন কঠিন</h2>
+      <p>বেশিরভাগ রিমাইন্ডার অ্যাপ একবারে একটি অ্যালার্ম ধরে বানানো ও পরীক্ষা করা: বাজে, উত্তর দেন, থামে। একই মিনিটে দুটি
+        অ্যালার্ম এমন ঘটনা যা কেউ পরীক্ষা করে না, যতক্ষণ না কোনো ব্যবহারকারী জানান। আমি জানি, কারণ নিচের প্রতিটি সমস্যা আমি
+        নিজের অ্যাপেই পেয়েছিলাম, তারপর ঠিক করেছি।</p>
+      <ul>
+        <li><strong>নতুন অ্যালার্ম আগেরটিকে সরিয়ে দেয়।</strong> অ্যালার্মের পর্দায় একটাই জিনিস দেখানো যায়, তাই দ্বিতীয়
+          রিমাইন্ডার পর্দা নিয়ে নেয়, প্রথমটি পেছনে হারিয়ে যায়।</li>
+        <li><strong>এক চাপে সব চুপ।</strong> সামনের রিমাইন্ডারে উত্তর দিলেন, আর সবগুলোর শব্দই থেমে গেল, বাকিগুলো আর
+          দেখাই হলো না।</li>
+        <li><strong>একগাদা ব্যানার।</strong> ফোন ব্যবহারের সময় প্রতিটি রিমাইন্ডার একটার পর একটা নিজের ব্যানার দেখায়, প্রথমগুলো
+          পড়ার আগেই চলে যায়।</li>
+        <li><strong>কণ্ঠ শুধু শেষেরটা পড়ে।</strong> অ্যাপ রিমাইন্ডার পড়ে শোনালে প্রতিটি নতুন নাম আগেরটাকে কেটে দেয়।</li>
+        <li><strong>উত্তর না দেওয়া অ্যালার্ম থেমে যায়।</strong> কয়েক মিনিট বাজার পর শব্দ থামে, রিমাইন্ডার হারিয়ে যায়, হিস্ট্রিতেও
+          লেখা থাকে না যে মিস করেছেন।</li>
+      </ul>
+
+      <div class="callout">
+        <h4>দুই মিনিটের পরীক্ষা</h4>
+        <p>অ্যাপে দুই-তিন মিনিট পরের একই মিনিটে দুটি রিমাইন্ডার সেট করে ফোন লক করুন। বাজলে দেখুন <strong>দুটির নামই</strong>
+          আসে কি না। <strong>শুধু একটিতে</strong> উত্তর দিয়ে দেখুন অন্যটি বাজতে থাকে কি না। পরে অ্যাপের হিস্ট্রি খুলে দেখুন
+          দুটিই আছে কি না। কোনো ধাপে আটকালে, বিল আসার আগেই ফাঁকটা ধরে ফেললেন।</p>
+      </div>
+
+      <h2>ঠিকঠাক অ্যাপ যা করে</h2>
+      <p>রিমাইন্ডার একসাথে পড়লে অ্যাপের উচিত সেগুলোকে তালিকা হিসেবে দেখা, এমন সারি নয় যেখানে নতুনটাই জেতে:</p>
+      <ol>
+        <li><strong>এক পর্দায় সবগুলোর নাম</strong>, আর প্রতিটিতে আলাদা করে উত্তর দেওয়ার উপায়।</li>
+        <li><strong>একটিতে উত্তর দিলে বাকিগুলো বাজতে থাকে</strong>, যাতে ভুল করে কিছু বাদ না পড়ে।</li>
+        <li><strong>সবগুলোর জন্য এক চাপ</strong>: সব Done বা সব স্নুজ, যখন সত্যিই একসাথে সামলাচ্ছেন।</li>
+        <li><strong>পাঁচটা নয়, একটা ব্যানার</strong>, ফোন ব্যবহারের সময়।</li>
+        <li><strong>চুপচাপ কিছুই হারায় না</strong>: উত্তর না দেওয়া রিমাইন্ডার আবার আসে, তারপরও উত্তর না পেলে মিস হিসেবে লেখা থাকে।</li>
+      </ol>
+
+      <h2>আপনার অ্যাপ পরীক্ষায় না টিকলে</h2>
+      <p>সবচেয়ে সহজ উপায় সময় ছড়িয়ে দেওয়া: ৯:০০, ৯:০৫, ৯:১০ কখনো মেলে না, তাই একবারে একটি অ্যালার্ম সামলানো অ্যাপও
+        প্রতিটি ঠিকমতো দেখায়। মৌলিক সেটিংসও দেখে নিন, কারণ রিমাইন্ডার একেবারেই না বাজা আলাদা সমস্যা, সাধারণত ব্যাটারির
+        সেটিং। Xiaomi, Redmi বা POCO ফোনে আরও দেখুন
+        <a href="/blog/bn/xiaomi-alarm-shudhu-notification/">অ্যালার্ম কেন শুধু নোটিফিকেশন হয়ে আসে</a>।</p>
+
+      <div class="app-promo">
+        <img src="/assets/nextcue_icon.png" alt="NextCue অ্যাপ আইকন" loading="lazy">
+        <div class="app-promo-text">
+          <h4 class="bn-text" lang="bn">একসাথের কিউ NextCue কীভাবে সামলায়</h4>
+          <p class="bn-text" lang="bn"><a href="/apps/nextcue/">NextCue</a>-তে একই মিনিটের কিউগুলো একটি অ্যালার্ম পর্দায়
+            আসে: প্রতিটির আলাদা সারি ও নিজস্ব Done, আর সবগুলো একসাথে Done ও Snooze করার বোতাম। ফোন ব্যবহারের সময় প্রতিটির
+            আলাদা ব্যানারের বদলে একটি ব্যানার আসে, আর কিউ পড়ে শোনানো চালু থাকলে এক বাক্যে সবগুলোর নাম বলে। উত্তর না দেওয়া কিউ
+            স্নুজ হয়ে আবার বাজে, তিনবার পর্যন্ত, তারপর হিস্ট্রিতে মিস হিসেবে লেখা থাকে; কখনো চুপচাপ হারায় না। বিল, নবায়ন,
+            সাবস্ক্রিপশন আর গুরুত্বপূর্ণ তারিখের জন্য, Google Play-তে ফ্রি।</p>
+          <a href="https://play.google.com/store/apps/details?id=com.rafiqctgbd.nextcue" class="btn btn-play" target="_blank" rel="noopener" style="margin:0 10px 10px 0;">NextCue</a>
+        </div>
+      </div>
+
+      <h2>সংক্ষেপে</h2>
+      <p>একই মিনিটে দুটি রিমাইন্ডারেই সবচেয়ে বেশি ভুল হয়। ফোন লক করে একবার পরীক্ষা করুন: পর্দায় দুটির নাম, একটিতে উত্তর,
+        অন্যটি তখনো বাজে, হিস্ট্রিতে দুটিই। অ্যাপ টিকলে বিল ৯টাতেই রাখুন। না টিকলে কয়েক মিনিট পরপর রাখুন, বা এমন অ্যাপ নিন যা
+        একসাথে সামলায়।</p>
+
+      <div class="tag-row">
+        <span class="tag-chip">বিল রিমাইন্ডার</span>
+        <span class="tag-chip">একাধিক অ্যালার্ম</span>
+        <span class="tag-chip">রিমাইন্ডার অ্যাপ</span>
+        <span class="tag-chip">অ্যান্ড্রয়েড</span>
+      </div>
+
+      <h2>আরও পড়ুন</h2>
+      <div class="related-grid">
+        <a href="/blog/bn/bill-renewal-reminder-shohoj-upay/" class="article-card">
+          <span class="article-tag">বিল ও নবায়ন</span>
+          <h3>বিল আর নবায়নের তারিখ ভুলে যাওয়া বন্ধ করার সহজ উপায়</h3>
+        </a>
+        <a href="/blog/bn/android-reminder-baje-na-keno/" class="article-card">
+          <span class="article-tag">অ্যান্ড্রয়েড সমস্যা ও সমাধান</span>
+          <h3>অ্যান্ড্রয়েডে রিমাইন্ডার বাজে না কেন &mdash; আর কীভাবে ঠিক করবেন</h3>
+        </a>
+      </div>
+
+      <h2>সচরাচর জিজ্ঞাসিত প্রশ্ন</h2>
+      <div class="faq-item">
+        <h3>একই মিনিটে দুটি রিমাইন্ডার থাকলে কী হয়?</h3>
+        <p>অ্যাপের ওপর নির্ভর করে। ভালো রিমাইন্ডার অ্যাপ দুটিই একসাথে দেখায় আর আলাদা করে উত্তর দিতে দেয়। অনেক অ্যাপে দ্বিতীয় অ্যালার্ম প্রথমটিকে সরিয়ে দেয়, একটিতে চাপলে দুটিই থেমে যায়, বা কেউ উত্তর না দিলে অ্যালার্ম থেমে হারিয়ে যায়।</p>
+      </div>
+      <div class="faq-item">
+        <h3>একসাথে দুটি রিমাইন্ডার দিয়ে অ্যাপ কীভাবে পরীক্ষা করব?</h3>
+        <p>দুই-তিন মিনিট পরের একই মিনিটে দুটি রিমাইন্ডার সেট করে ফোন লক করুন। বাজলে দেখুন দুটির নামই আসে কি না, শুধু একটিতে উত্তর দিন, আর দেখুন অন্যটি বাজতে থাকে কি না। পরে অ্যাপের হিস্ট্রিতে দুটিই আছে কি না দেখুন।</p>
+      </div>
+      <div class="faq-item">
+        <h3>তাহলে কি রিমাইন্ডারগুলো কয়েক মিনিট পরপর রাখা ভালো?</h3>
+        <p>আপনার অ্যাপ একবারে একটি অ্যালার্মই ঠিকমতো সামলালে হ্যাঁ: ৯:০০, ৯:০৫, ৯:১০ কখনো মেলে না। যে অ্যাপ একসাথের রিমাইন্ডার এক পর্দায় দেখায়, তাতে দরকার নেই; বরং সব বিল এক সময়ে রাখলে একবারে বসে মেটানো সহজ।</p>
+      </div>
+      <div class="faq-item">
+        <h3>একসাথে কয়েকটি কিউ থাকলে NextCue কী করে?</h3>
+        <p>সবগুলো একটি অ্যালার্ম পর্দায় আসে, প্রতিটির আলাদা সারি ও Done বোতামসহ, আর থাকে সবগুলো একসাথে Done ও Snooze করার বোতাম। ফোন ব্যবহারের সময় প্রতিটির আলাদা ব্যানারের বদলে একটি ব্যানার আসে। উত্তর না দেওয়া কিউ স্নুজ হয়ে আবার বাজে, তারপরও উত্তর না পেলে হিস্ট্রিতে মিস হিসেবে লেখা থাকে।</p>
+      </div>
+
+    </div>
+  </section>
+
+
+  <script>
+    (function () {
+      var toggle = document.getElementById('navToggle');
+      var navList = document.getElementById('navList');
+      if (toggle && navList) {
+        toggle.addEventListener('click', function () {
+          var isOpen = navList.classList.toggle('open');
+          toggle.classList.toggle('open', isOpen);
+          toggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+        });
+        navList.querySelectorAll('a').forEach(function (link) {
+          link.addEventListener('click', function () {
+            navList.classList.remove('open');
+            toggle.classList.remove('open');
+            toggle.setAttribute('aria-expanded', 'false');
+          });
+        });
+      }
+      var backToTop = document.getElementById('backToTop');
+      if (backToTop) {
+        window.addEventListener('scroll', function () {
+          backToTop.classList.toggle('visible', window.scrollY > 500);
+        });
+        backToTop.addEventListener('click', function () {
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+      }
+    })();
+  </script>
+
+</main>
+</body>
+
+</html>
