@@ -864,7 +864,9 @@
       /* Deliberate exception, by owner's request: the hero signal field
          (canvas #heroCanvas, driven by the JS near the bottom of this file)
          keeps animating for every visitor. That block of JS intentionally
-         does not check prefers-reduced-motion. Everything else on the site —
+         does not check prefers-reduced-motion. The hummingbird
+         (/assets/hummingbird.js, data-always) is the second exception, also
+         by owner's request. Everything else on the site —
          nav menu, scroll reveal, back-to-top — still respects the preference
          normally via the blanket rule above. */
     }
@@ -1202,7 +1204,7 @@
         <a href="/resume/" class="btn btn-secondary">📄 View Resume</a>
       </div>
       <p style="margin-top:1rem;font-size:0.9rem;color:var(--muted);">
-        My Android apps are published as <a href="/apps/">SixSeasons Labs</a>.
+        My Android apps are published as <a href="/apps/" style="color:var(--accent);">SixSeasons Labs</a>.
       </p>
     </div>
   </section>
@@ -2097,6 +2099,10 @@
       requestAnimationFrame(function () { canvas.classList.add("is-ready"); });
     })();
   </script>
+
+  <!-- Hummingbird that follows the mouse (homepage only, mouse users only).
+       data-always: shown even with reduced motion, by owner's request. -->
+  <script src="/assets/hummingbird.js" defer data-always></script>
 
 </body>
 
