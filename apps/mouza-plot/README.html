@@ -819,6 +819,21 @@
     .faq details p { margin: 0.7rem 0 0; }
 
     .ui { color: var(--text); font-weight: 600; white-space: nowrap; }
+
+    /* Phones: keep the guide inside the screen. The nowrap .ui labels above
+       (longest: "Map vs ground (lengths measured on the land)") gave the
+       single grid column a min-content width of ~380px, so on 360/375px
+       screens the page was clipped on the right and, after the #bn jump,
+       shifted so the text touched the left edge. */
+    @media (max-width: 640px) {
+      .main-wrap { grid-template-columns: minmax(0, 1fr) !important; }
+      .main-wrap > *, .content { min-width: 0; }
+      .ui { white-space: normal; }
+      .content p, .content li, .content td, .content th, .content a { overflow-wrap: anywhere; }
+      .bn, .bn * { word-break: normal; }
+      .content img, .content video, .content iframe { max-width: 100%; height: auto; }
+      .content table, .content pre { display: block; max-width: 100%; overflow-x: auto; }
+    }
   </style>
 
   <!-- Favicon -->
