@@ -1043,7 +1043,7 @@
 
     .shots {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(min(190px, 100%), 1fr));
+      grid-template-columns: repeat(4, 1fr);
       gap: 1.2rem;
     }
 
@@ -1057,6 +1057,7 @@
     .shots img { width: 100%; height: auto; display: block; border-radius: 10px; }
 
     .shots figcaption { color: var(--muted); font-size: 0.82rem; margin-top: 8px; text-align: center; }
+    @media (max-width: 760px) { .shots { grid-template-columns: repeat(2, 1fr); gap: 0.8rem; } .shots figure { padding: 6px; } }
 
     .steps3 {
       display: grid;
@@ -1186,7 +1187,7 @@
       </div>
 
       <div class="hero-shot">
-        <img src="img/hero.webp" alt="Mouza Plot measuring a plot on a Mouza map: 39.338 decimal, 23.799 katha" width="540" height="1160" fetchpriority="high">
+        <img src="img/hero-2.webp" alt="Mouza Plot measuring a plot on a Mouza map: 101.405 decimal, 61.346 katha" width="720" height="1433" fetchpriority="high">
       </div>
     </div>
   </section>
@@ -1491,28 +1492,71 @@
       <h2>See it on a real Mouza map</h2>
       <div class="shots">
         <figure>
-          <img src="img/1-area.webp" alt="Plot area in decimal, katha, bigha and acre" width="540" height="960" loading="lazy" decoding="async">
+          <img src="img/en/1-area.webp" alt="Plot area in decimal, katha, bigha and acre" width="720" height="1280" loading="lazy" decoding="async">
           <figcaption>Plot area in decimal, katha, bigha and acre</figcaption>
         </figure>
         <figure>
-          <img src="img/2-trace.webp" alt="Tracing plot corners under the red crosshair" width="540" height="960" loading="lazy" decoding="async">
-          <figcaption>Tracing plot corners under the red crosshair</figcaption>
+          <img src="img/en/2-frontage.webp" alt="Dividing a plot from the road side: feet and decimals both exact (Pro)" width="720" height="1280" loading="lazy" decoding="async">
+          <figcaption>Dividing a plot from the road side: feet and decimals both exact (Pro)</figcaption>
         </figure>
         <figure>
-          <img src="img/3-browse.webp" alt="Browsing Mouza maps by division, district and upazila" width="540" height="960" loading="lazy" decoding="async">
-          <figcaption>Browsing Mouza maps by division, district and upazila</figcaption>
+          <img src="img/en/3-trace.webp" alt="Tracing the boundary under a fixed crosshair" width="720" height="1280" loading="lazy" decoding="async">
+          <figcaption>Tracing the boundary under a fixed crosshair</figcaption>
         </figure>
         <figure>
-          <img src="img/4-preview.webp" alt="Previewing a map before downloading it" width="540" height="960" loading="lazy" decoding="async">
-          <figcaption>Previewing a map before downloading it</figcaption>
+          <img src="img/en/4-whole.webp" alt="The whole Mouza map over the satellite map, approximate (Pro)" width="720" height="1280" loading="lazy" decoding="async">
+          <figcaption>The whole Mouza map over the satellite map, approximate (Pro)</figcaption>
         </figure>
         <figure>
-          <img src="img/5-zoom.webp" alt="Zooming into a full-resolution map" width="540" height="960" loading="lazy" decoding="async">
-          <figcaption>Zooming into a full-resolution map</figcaption>
+          <img src="img/en/5-compare.webp" alt="Compare surveys: which old dag lies under each new dag (Pro)" width="720" height="1280" loading="lazy" decoding="async">
+          <figcaption>Compare surveys: which old dag lies under each new dag (Pro)</figcaption>
         </figure>
         <figure>
-          <img src="img/6-satellite.webp" alt="Plots from a Mouza map shown on the satellite map from matched landmarks" width="540" height="960" loading="lazy" decoding="async">
-          <figcaption>Your plots on the satellite map, placed from landmarks</figcaption>
+          <img src="img/en/6-pdf.webp" alt="A PDF report with sides, corner angles and area" width="720" height="1280" loading="lazy" decoding="async">
+          <figcaption>A PDF report with sides, corner angles and area</figcaption>
+        </figure>
+        <figure>
+          <img src="img/en/7-field.webp" alt="Area from lengths measured on the ground" width="720" height="1280" loading="lazy" decoding="async">
+          <figcaption>Area from lengths measured on the ground</figcaption>
+        </figure>
+        <figure>
+          <img src="img/en/8-browse.webp" alt="Browsing Mouza maps by division, district, upazila and survey" width="720" height="1280" loading="lazy" decoding="async">
+          <figcaption>Browsing Mouza maps by division, district, upazila and survey</figcaption>
+        </figure>
+      </div>
+      <h3 class="bn" lang="bn" style="margin:2.2rem 0 1rem;">বাংলায় দেখুন</h3>
+      <div class="shots bn" lang="bn">
+        <figure>
+          <img src="img/bn/1-area.webp" alt="যেকোনো দাগের ক্ষেত্রফল: শতক, কাঠা, বিঘা ও একরে" width="720" height="1280" loading="lazy" decoding="async">
+          <figcaption>যেকোনো দাগের ক্ষেত্রফল: শতক, কাঠা, বিঘা ও একরে</figcaption>
+        </figure>
+        <figure>
+          <img src="img/bn/2-frontage.webp" alt="রাস্তার মাপে জমি ভাগ: ফুট ও শতক দুটোই ঠিক (Pro)" width="720" height="1280" loading="lazy" decoding="async">
+          <figcaption>রাস্তার মাপে জমি ভাগ: ফুট ও শতক দুটোই ঠিক (Pro)</figcaption>
+        </figure>
+        <figure>
+          <img src="img/bn/3-trace.webp" alt="স্থির ক্রসহেয়ারে দাগের সীমানা আঁকা" width="720" height="1280" loading="lazy" decoding="async">
+          <figcaption>স্থির ক্রসহেয়ারে দাগের সীমানা আঁকা</figcaption>
+        </figure>
+        <figure>
+          <img src="img/bn/4-whole.webp" alt="পুরো মৌজা ম্যাপ স্যাটেলাইটের ওপর, আনুমানিক (Pro)" width="720" height="1280" loading="lazy" decoding="async">
+          <figcaption>পুরো মৌজা ম্যাপ স্যাটেলাইটের ওপর, আনুমানিক (Pro)</figcaption>
+        </figure>
+        <figure>
+          <img src="img/bn/5-compare.webp" alt="তুলনামূলক নকশা: নতুন দাগের নিচে কোন পুরোনো দাগ (Pro)" width="720" height="1280" loading="lazy" decoding="async">
+          <figcaption>তুলনামূলক নকশা: নতুন দাগের নিচে কোন পুরোনো দাগ (Pro)</figcaption>
+        </figure>
+        <figure>
+          <img src="img/bn/6-pdf.webp" alt="বাহু, কোণ ও ক্ষেত্রফলসহ PDF রিপোর্ট" width="720" height="1280" loading="lazy" decoding="async">
+          <figcaption>বাহু, কোণ ও ক্ষেত্রফলসহ PDF রিপোর্ট</figcaption>
+        </figure>
+        <figure>
+          <img src="img/bn/7-field.webp" alt="মাঠে মাপা দৈর্ঘ্য থেকে জমির হিসাব" width="720" height="1280" loading="lazy" decoding="async">
+          <figcaption>মাঠে মাপা দৈর্ঘ্য থেকে জমির হিসাব</figcaption>
+        </figure>
+        <figure>
+          <img src="img/bn/8-browse.webp" alt="বিভাগ, জেলা, উপজেলা ও জরিপ অনুযায়ী মৌজা ম্যাপ" width="720" height="1280" loading="lazy" decoding="async">
+          <figcaption>বিভাগ, জেলা, উপজেলা ও জরিপ অনুযায়ী মৌজা ম্যাপ</figcaption>
         </figure>
       </div>
     </div>
