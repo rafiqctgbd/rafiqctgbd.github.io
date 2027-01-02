@@ -1042,21 +1042,13 @@
           <li><strong>A. Printed scale + scan DPI.</strong> Tap the map's scale (16″, 32″, 64″, 80″ or Custom). The
             scan resolution is read from the file; if the file doesn't say, the app assumes
             <strong>400 DPI</strong>, the resolution of the government scans, and tells you so.</li>
-          <li><strong>B. Two points, known distance.</strong> Better when the scan may have been resized or the
-            paper has shrunk. Choose <span class="ui">Mark two points</span>, put the crosshair on each end of the printed
-            <strong>chain scale bar</strong> (or any distance you know) and add a point at each end, then enter the
-            real distance.</li>
-          <li><strong>Check it</strong> with the <span class="ui">Distance</span> tool: measure the scale bar and compare. After a
-            two-point calibration the app also compares it with the printed scale: it tells you if the image looks
-            resized (for example "about 80% of the original scan, 320 DPI") or if your points match a different
-            scale, such as 32″ instead of 16″.</li>
-          <li><strong>Measuring the scale bar offers the fix.</strong> When a <span class="ui">Distance</span> line measures the chain scale bar and
-            the scan is a little resized, the app says by how many per cent and offers <span class="ui">Calibrate on this line</span> in one tap.
-            Until a map is calibrated on its scale bar, the map panel shows <span class="ui">Not checked on the chain scale bar</span>; tap it to
-            calibrate. Many scans are 1–2% resized, which makes areas 2–4% off.</li>
+          <li><strong>B. Two points, known distance.</strong> Better when the scan may have been resized or the paper has shrunk. Choose <span class="ui">Mark two points</span>, put a point on each end of a distance you know, or of the printed <strong>chain scale bar</strong> (in the middle of its thick end lines), then enter the real distance.</li>
+          <li><strong>Check it with a plot whose recorded area you know.</strong> If it agrees, keep the printed scale; there is nothing more to do. If it does not, calibrate with two points. After a two-point calibration the app also compares it with the printed scale: it tells you if the image looks resized (for example "about 80% of the original scan, 320 DPI") or if your points match a different scale, such as 32″ instead of 16″.</li>
+          <li><strong>The scale bar is a second check, not the last word.</strong> It was drawn by hand, so it can be a little off itself, and calibrating on a bar drawn short makes every area too large. When a <span class="ui">Distance</span> line measures the bar, the app says by how many per cent it differs: a difference of 1–2% is normal and the printed scale can stay. If it differs by more, and a plot of known area is off the same way, tap <span class="ui">Calibrate on this line</span>.</li>
           <li><strong>C. North.</strong> If the scan is a little turned, choose <span class="ui">Mark the north arrow</span>
             and put a point on the tail of the printed north arrow, then on its head. Dividing a plot west–east or
             north–south then follows the map's north.</li>
+          <li><strong>Scan squeezed one way?</strong> If widths measure short while lengths are right (or the other way round), no single calibration helps. Keep one <span class="ui">Distance</span> line across the sheet and one along it, both of known length, then choose <span class="ui">Scan squeezed one way? Put it right</span> on the calibration screen. The app makes a corrected copy with your plots, lines and notes; the first map stays as it is.</li>
           <li>Bigha and kani sizes differ from area to area. Set the ones used where your land is in Settings ›
             <span class="ui">Bigha–katha</span> (default 1 bigha = 33.06 decimal = 20 katha) and
             <span class="ui">Kani–gonda</span> (default 1 kani = 40 decimal). Every map and the Google map use them.</li>
@@ -1193,6 +1185,9 @@
             <span class="ui">With the Mouza map image</span> for a clean print. Choose <span class="ui">Lines</span> (thin, normal, thick) and <span class="ui">Lettering</span> (small, normal, big). <span class="ui">Measured distances</span> puts the distance lines you kept into the PDF
             or leaves them out. <span class="ui">Side lengths</span> can be turned off in the drawing; the tables keep them.</li>
           <li><strong>Plots on a clean sheet:</strong> choose one or more plots, then ⋮ menu › <span class="ui">Open on a blank sheet</span>. They are copied to a new sheet at their real size, with their lines and diagonals; the map stays as it is.</li>
+          <li id="g-diagonal"><strong>A measured diagonal sets the true shape</strong> (free, on a blank sheet): choose the plot, turn on its diagonals and tap <span class="ui">Edit a diagonal: type its length</span>. Pick a diagonal or a side and type the length you taped; the new area shows before you tap <span class="ui">Set</span>. The other sides keep their lengths, only the angles turn. Set the sides first if you drew them by eye.</li>
+          <li><strong>Copy a plot beside itself</strong> (free): choose it and tap <span class="ui">Copy this dag</span>, move the map to where you want the copy and tap <span class="ui">Place here</span>. Put your own dimension lines on the copy and keep the map's plot clean. A copy is not counted in totals unless you give it a name of its own.</li>
+          <li><strong>The map as a JPG</strong> (free): ⋮ menu › <span class="ui">Save map as JPG…</span>, full or half size, to save or share. It is the scanned map only, without the plots you drew; the PDF report has those.</li>
           <li><strong>Lay out your own page</strong> (<span class="ui">Pro</span>)<strong>:</strong> ⋮ menu › <span class="ui">Lay out your own page</span>. Put dags, a table, text, pictures, a scale bar and a north arrow anywhere on a page from A4 to A0,
             upright or <span class="ui">Landscape</span>. Tap a thing to choose it, drag to move it, and use two fingers to size or turn it. <span class="ui">Type the scale</span> sets how many feet one inch of paper is; print at 100% or
             “Actual size” to keep it true. The page is kept with the map. Each PDF counts like one with your report details: Pro, or one ad.</li>
@@ -1218,8 +1213,7 @@
 
         <h3 id="g-accuracy">7. Accuracy tips</h3>
         <ol>
-          <li>Calibrate with the <strong>chain scale bar</strong> on the sheet, not only the printed scale: old paper
-            shrinks and scans get resized.</li>
+          <li>Measure one plot whose <strong>recorded area you know</strong> first. If it agrees, keep the printed scale. If not, calibrate on a known length or the chain scale bar; the bar was drawn by hand and can be a little off itself.</li>
           <li>Zoom in until a printed line is several pixels thick and place each corner on the <strong>middle</strong>
             of the line.</li>
           <li>A scanned map is a copy of a hand-drawn sheet. Expect small differences from the recorded area, and use
@@ -1258,8 +1252,7 @@
           <li><strong>Match each landmark:</strong> tap its number, then find it on the satellite map and tap
             <span class="ui">Set here</span>, or stand at it and tap <span class="ui">GPS</span>. Two matched landmarks place the
             map; more give a check, and the app shows how many metres each one is off.</li>
-          <li><strong>Does it match?</strong> Once placed, the app asks whether the dag lines match the field boundaries. If they don't, the
-            usual cause is the scan's scale: tap <span class="ui">Check the scale (Calibrate)</span> and calibrate on the chain scale bar.</li>
+          <li><strong>Does it match?</strong> Once placed, the app asks whether the dag lines match the field boundaries. If they don't, one cause can be the scan's scale: measure a plot whose recorded area you know, and if it is off too, tap <span class="ui">Check the scale (Calibrate)</span>.</li>
           <li>Your plots appear in yellow on the satellite map. Tap one to compare its area on the Mouza map with its area as
             placed, or <span class="ui">Copy to Google map</span> to fine-tune its corners on the Google map tab.</li>
           <li><strong>The whole Mouza map:</strong> with two landmarks matched, the layers button › <span class="ui">Whole Mouza map</span> lays the
@@ -1411,8 +1404,10 @@
             (the road, say) and its land in decimals; the rest works itself out and redraws as you type. <span class="ui">Change its shape (inner sides, diagonal)</span> lets you type an inner side or the diagonal instead: at most two of these three and
             the area. If the measurements do not fit the plot, the app says so. <span class="ui">Move its points by hand</span> turns the piece into a line with bends, to finish by dragging.</li>
           <li id="g-road"><strong>Draw a road of any shape:</strong> under <span class="ui">Draw a line</span>, choose <span class="ui">Draw a road</span> and type its width. Tap <span class="ui">Add point here</span> at the start, at each turn and at the end; <span class="ui">+ Another branch (T shape)</span> adds a branch.
-            Along a side the road lies inside the plot at its full width; elsewhere it is as wide on both sides of your line. It works before or after dividing: on a plot already divided, <span class="ui">Take the road out</span> cuts it from each part it crosses, and the parts keep their names.
+            Along an outer side the road lies inside the plot at its full width; elsewhere choose <span class="ui">Equally on both sides of the line</span> or <span class="ui">All on one side of the line</span>. It works before or after dividing: on a plot already divided, <span class="ui">Take the road out</span> cuts it from each part it crosses, and the parts keep their names.
             At least one end of the road must reach the plot's boundary, and the road cannot close on itself.</li>
+          <li><strong>A road between two plots:</strong> draw it along the shared side and tick the neighbour under <span class="ui">Take land from the dag beside it too:</span>. A 6-foot road then takes 3 feet from each. If one side is a pond, take it all from the other.</li>
+          <li><strong>See a road without dividing:</strong> <span class="ui">Keep on the map without dividing</span> leaves the plot whole and shows the road's area and the land left, on the map and in the plot's PDF. Change it, cut it out or remove it later from the plot.</li>
           <li><strong>Lengths in this section</strong> have two boxes, feet and inches: 38 and 11 for 38′ 11″. With metres as the main unit there is one box.</li>
           <li><strong>Names:</strong> type them separated by commas, such as <span class="ui">Rahim, Karim</span> (optional). They show on the parts and in the PDF.</li>
           <li>The parts show on the map in colour, each with its area in decimal, katha and kani–gonda. If a part would
@@ -1536,9 +1531,7 @@
         </details>
         <details>
           <summary>The area is different from my khatian or deed.</summary>
-          <p>First check the calibration against the chain scale bar with the Distance tool. Small differences are
-            normal for a scanned hand-drawn map. A large one usually means the scale is off, a corner is on the wrong
-            line, or the plot's boundary on the map differs from the recorded one.</p>
+          <p>Small differences are normal for a scanned hand-drawn map. First measure another plot whose recorded area you know. If that is off the same way, the scale is likely the cause: see <a href="#g-scale">Set the scale</a>. If you calibrated on the chain scale bar and every plot comes out too large or too small, go back to the printed scale and compare. Otherwise a corner may be on the wrong line, or the plot's boundary on the map differs from the recorded one.</p>
         </details>
         <details>
           <summary>Where are my downloaded maps?</summary>
@@ -1827,10 +1820,11 @@
         <p>আয়তন ততটাই নির্ভুল, স্কেল যতটা নির্ভুল। প্রথমবার ম্যাপ খুললে অ্যাপ জিজ্ঞেস করে <strong>&quot;এই ম্যাপের স্কেল কত?&quot;</strong>: ম্যাপে, সাধারণত শিরোনামের কাছে, যে স্কেল ছাপা আছে তা বেছে নিন। মৌজা ম্যাপে চারটির একটি থাকে: <strong>১৬, ৩২, ৬৪ বা ৮০ ইঞ্চি = ১ মাইল</strong> (১:৩,৯৬০, ১:১,৯৮০, ১:৯৯০ বা ১:৭৯২)। বেশিরভাগই ১৬″; ভুলটি বাছলে আয়তন ৪ গুণ বা তার বেশি বড় বা ছোট হয়ে যায়। পরে বদলাতে ম্যাপের ওপরের <strong>রুলার আইকনে</strong> ট্যাপ করুন।</p>
         <ol>
           <li><strong>ক. ছাপা স্কেল + স্ক্যান DPI।</strong> ম্যাপের স্কেলে ট্যাপ করুন (১৬″, ৩২″, ৬৪″, ৮০″ বা কাস্টম)। স্ক্যানের রেজোলিউশন ফাইল থেকেই পড়া হয়; ফাইলে না থাকলে অ্যাপ সরকারি স্ক্যানের রেজোলিউশন <strong>৪০০ DPI</strong> ধরে নেয় এবং তা জানিয়ে দেয়।</li>
-          <li><strong>খ. দুটি বিন্দু, জানা দূরত্ব।</strong> স্ক্যান ছোট-বড় করা হয়ে থাকলে বা কাগজ সংকুচিত হলে এটি ভালো। <span class="ui">দুটি বিন্দু দিন</span> বেছে ছাপা <strong>চেইন স্কেল বার</strong>-এর (বা আপনার জানা যেকোনো দূরত্বের) দুই প্রান্তে ক্রসহেয়ার রেখে বিন্দু দিন, তারপর প্রকৃত দূরত্ব লিখুন।</li>
-          <li><strong>যাচাই করুন</strong> <span class="ui">দূরত্ব</span> টুল দিয়ে: স্কেল বার মেপে মিলিয়ে দেখুন। দুই-বিন্দু ক্যালিব্রেশনের পর অ্যাপ তা ছাপা স্কেলের সাথেও মেলায়: ছবি ছোট-বড় করা মনে হলে (যেমন &quot;মূল স্ক্যানের প্রায় ৮০%, ৩২০ DPI&quot;) বা আপনার বিন্দুগুলো অন্য স্কেলের সাথে মিললে (যেমন ১৬″-এর বদলে ৩২″) তা জানিয়ে দেয়।</li>
-          <li><strong>স্কেল বার মাপলেই ঠিক করার প্রস্তাব।</strong> <span class="ui">দূরত্ব</span> লাইনে চেইন স্কেল বার মাপলে স্ক্যান সামান্য ছোট-বড় হলে অ্যাপ কত শতাংশ তা জানায় এবং এক চাপে <span class="ui">এই লাইন ধরে ক্যালিব্রেট করুন</span> দেয়। স্কেল বার দিয়ে ক্যালিব্রেট না করা পর্যন্ত ম্যাপের প্যানেলে <span class="ui">স্কেল বার দিয়ে যাচাই হয়নি</span> দেখায়; চাপলে ক্যালিব্রেশন খোলে। অনেক স্ক্যান ১–২% ছোট-বড়, তাতে জমি ২–৪% কম-বেশি আসে।</li>
+          <li><strong>খ. দুটি বিন্দু, জানা দূরত্ব।</strong> স্ক্যান ছোট-বড় করা হয়ে থাকলে বা কাগজ সংকুচিত হলে এটি ভালো। <span class="ui">দুটি বিন্দু দিন</span> বেছে জানা কোনো দূরত্বের, বা ছাপা <strong>চেইন স্কেল বার</strong>-এর দুই প্রান্তে (মোটা রেখার মাঝখানে) বিন্দু দিন, তারপর প্রকৃত দূরত্ব লিখুন।</li>
+          <li><strong>রেকর্ডে জমি জানা আছে এমন একটি দাগ মেপে মিলিয়ে নিন।</strong> মিলে গেলে ছাপা স্কেলই রাখুন, আর কিছু করতে হবে না। না মিললে দুটি বিন্দু দিয়ে ক্যালিব্রেট করুন। দুই-বিন্দু ক্যালিব্রেশনের পর অ্যাপ তা ছাপা স্কেলের সাথেও মেলায়: ছবি ছোট-বড় করা মনে হলে (যেমন &quot;মূল স্ক্যানের প্রায় ৮০%, ৩২০ DPI&quot;) বা আপনার বিন্দুগুলো অন্য স্কেলের সাথে মিললে (যেমন ১৬″-এর বদলে ৩২″) তা জানিয়ে দেয়।</li>
+          <li><strong>স্কেল বার দ্বিতীয় যাচাই, শেষ কথা নয়।</strong> বারটি হাতে আঁকা, তাই নিজেই একটু কম-বেশি হতে পারে; ছোট করে আঁকা বার ধরে ক্যালিব্রেট করলে সব জমি বেশি আসে। <span class="ui">দূরত্ব</span> লাইনে বারটি মাপলে অ্যাপ কত শতাংশ পার্থক্য তা জানায়: ১–২% স্বাভাবিক, ছাপা স্কেলই রাখা যায়। পার্থক্য এর বেশি হলে, আর জানা দাগের জমিও একই দিকে কম বা বেশি এলে, <span class="ui">এই লাইন ধরে ক্যালিব্রেট করুন</span> চাপুন।</li>
           <li><strong>গ. উত্তর দিক।</strong> স্ক্যান একটু ঘোরানো থাকলে <span class="ui">উত্তর তীর চিহ্নিত করুন</span> বেছে ছাপা উত্তর তীরের লেজে, তারপর মাথায় বিন্দু দিন। তখন দাগ পূর্ব–পশ্চিম বা উত্তর–দক্ষিণে ভাগ করলে ম্যাপের উত্তর দিক ধরেই ভাগ হয়।</li>
+          <li><strong>স্ক্যান এক দিকে চাপা?</strong> চওড়ার মাপ কম আসে কিন্তু লম্বার মাপ ঠিক (বা উল্টো) হলে সাধারণ ক্যালিব্রেটে ঠিক হয় না। <span class="ui">দূরত্ব</span> দিয়ে শিটের আড়াআড়ি একটি আর লম্বালম্বি একটি জানা মাপের লাইন সেভ করুন, তারপর ক্যালিব্রেশনে <span class="ui">স্ক্যান এক দিকে চাপা? ঠিক করুন</span> চাপুন। আপনার দাগ, লাইন ও লেখাসহ ঠিক করা একটি কপি তৈরি হয়; আগের ম্যাপ যেমন আছে তেমনই থাকে।</li>
           <li>বিঘা ও কানির মাপ এলাকাভেদে আলাদা। আপনার জমি যেখানে সেখানকার মাপ সেটিংস › <span class="ui">বিঘা–কাঠা</span> (ডিফল্ট ১ বিঘা = ৩৩.০৬ শতক = ২০ কাঠা) এবং <span class="ui">কানি–গণ্ডা</span> (ডিফল্ট ১ কানি = ৪০ শতক)-এ ঠিক করুন। প্রতিটি ম্যাপ ও গুগল ম্যাপ এগুলোই ব্যবহার করে।</li>
         </ol>
 
@@ -1889,6 +1883,9 @@
           <li><strong>PDF রিপোর্ট:</strong> একটি দাগ বেছে <span class="ui">PDF শেয়ার</span>-এ ট্যাপ করে হোয়াটসঅ্যাপ, ই-মেইল বা ড্রাইভে পাঠান। কয়েকটি দাগের জন্য ⋮ মেনু › <span class="ui">PDF রিপোর্ট শেয়ার / সেভ করুন…</span>: দাগগুলোতে টিক দিয়ে <span class="ui">শেয়ার</span> বা <span class="ui">সেভ</span> চাপুন। এতে প্রতিটি দাগের আয়তন, বাহু, পরিসীমা এবং ব্যবহৃত ক্যালিব্রেশন থাকে, আর ম্যাপে রাখা দূরত্বের লাইনগুলো তাদের মাপসহ আঁকা থাকে; প্রতিটি পাতার শেষে অ্যাপের নাম, Google Play-র লিংক ও তার QR কোড থাকে। ডায়ালগে <span class="ui">সব দাগ এক পাতায়</span> চালু করলে টিক দেওয়া সব দাগ একই স্কেলে এক পাতায় আসে, নিচে ক্ষেত্রফলের তালিকা ও মোট; <span class="ui">মৌজা ম্যাপের ছবি সহ</span> বন্ধ করলে সাদা পাতায় শুধু দাগ, প্রিন্টে পরিষ্কার; <span class="ui">প্রিভিউ দেখে ম্যাপ সাজান</span> দিয়ে পাতায় ম্যাপ টেনে সরান ও দুই আঙুলে ছোট-বড় করুন (সব দাগ একসাথে সরে, তাই অবস্থান ও স্কেল ঠিক থাকে)। <span class="ui">প্রতিবেদনের তথ্য</span> দিয়ে শিরোনাম, জমির মালিক বা আবেদনকারী, খতিয়ান, মৌজা, জেএল, সিট, জরিপ, উপজেলা, জেলা ও প্রস্তুতকারীর নাম দিন, চাইলে ফ্রেমসহ শিট (তথ্যের ঘর, সাংকেতিক চিহ্ন ও স্বাক্ষরের ঘর)। আপনার পদবি, ফোন, অফিসের নাম ও ঠিকানা একবারই দিন সেটিংস › <span class="ui">PDF প্রতিবেদনের তথ্য</span>-এ: অফিসের নাম ও ঠিকানা দাগের PDF-এর ওপরে থাকে, আর আপনার নাম ও স্বাক্ষরের ঘর মাঠের মাপ, খতিয়ানের অংশ ও দলিলের রেকর্ডের PDF-এও যায় (<span class="ui">Pro</span>: ফ্রি ব্যবহারকারী এই তথ্যসহ প্রতিটি PDF-এ একটি বিজ্ঞাপন দেখেন; বন্ধ করলে সাধারণ PDF)। সেখানে অফিসের নামের বাঁয়ে নিজের ব্যবসার <span class="ui">লোগো</span>-ও দিতে পারেন (সরকারি মনোগ্রাম বা সিল কখনো নয়)। PDF-এ চাইলে প্রতিটি দাগের ত্রিভুজ রেখা (অংশ ৫), <span class="ui">ডাইমেনশন লাইন</span> (দাগের বাইরে সরু রেখায় বাহুর মাপ, দুই দাগের একই বাহু একবার লেখা) আর <span class="ui">পাশে মৌজা ম্যাপের অংশ</span> থাকে: সাদা নকশার বাঁয়ে দাগগুলোর চারপাশের স্ক্যান করা ম্যাপের ছোট ছবি। লম্বা দাগের ছবি পাতায় আরও লম্বা হয়, আর বাহুর মাপ দুই এককে দেখানো যায় (অংশ ৪, <span class="ui">PDF-এও দুই একক দেখান</span>)।</li>
           <li><strong>শুধু নকশা, মোটা লাইন, বড় লেখা:</strong> PDF-এর ডায়ালগে <span class="ui">শুধু নকশা (জমিতে মেপে বসানোর জন্য)</span> চালু করলে পুরো পাতায় নকশা আসে, টেবিল ছাড়া; পরিষ্কার প্রিন্টের জন্য <span class="ui">মৌজা ম্যাপের ছবি সহ</span> বন্ধ রাখুন। <span class="ui">লাইন</span> (চিকন, মাঝারি, মোটা) ও <span class="ui">লেখা</span> (ছোট, মাঝারি, বড়) বেছে নিন। <span class="ui">মাপা দূরত্ব</span> দিয়ে ম্যাপে রাখা দূরত্বের লাইন PDF-এ রাখুন বা বাদ দিন। <span class="ui">বাহুর মাপ</span> বন্ধ করলে নকশায় বাহুর মাপ থাকে না; টেবিলে থাকে।</li>
           <li><strong>আলাদা পাতায় দাগ:</strong> এক বা কয়েকটি দাগ বেছে ⋮ মেনু › <span class="ui">খালি পাতায় খুলুন</span>। দাগ আসল মাপেই লাইন ও কর্ণসহ নতুন পাতায় কপি হয়; ম্যাপ যেমন আছে তেমনই থাকে।</li>
+          <li id="bn-diagonal"><strong>মাপা কর্ণ দিয়ে আসল আকৃতি</strong> (ফ্রি, খালি পাতায়): দাগ বেছে কর্ণ চালু করুন, তারপর <span class="ui">কর্ণ এডিট করুন: মাপ লিখুন</span> চাপুন। একটি কর্ণ বা বাহু বেছে জমিতে মাপা দৈর্ঘ্য লিখুন; <span class="ui">বসান</span> চাপার আগেই নতুন জমির মাপ দেখায়। অন্য বাহুর মাপ একই থাকে, শুধু কোণ বদলায়। বাহু চোখের আন্দাজে আঁকা হলে আগে বাহুর মাপ ঠিক করুন।</li>
+          <li><strong>দাগ কপি করে পাশে বসান</strong> (ফ্রি): দাগ বেছে <span class="ui">দাগটি কপি করুন</span> চাপুন, ম্যাপ সরিয়ে জায়গায় আনুন, তারপর <span class="ui">এখানে বসান</span>। কপির ওপর নিজের মতো মাপের লাইন দিন, মূল দাগ পরিষ্কার থাকবে। আলাদা নাম না দিলে কপি মোট হিসাবে ধরা হয় না।</li>
+          <li><strong>ম্যাপ JPG ছবি হিসেবে</strong> (ফ্রি): ⋮ মেনু › <span class="ui">ম্যাপ JPG ছবি করে সেভ…</span>, পুরো বা অর্ধেক সাইজে, সেভ বা শেয়ার করুন। এতে শুধু স্ক্যান করা ম্যাপটি থাকে; আপনার আঁকা দাগ থাকে PDF রিপোর্টে।</li>
           <li><strong>নিজের মতো পাতা সাজান</strong> (<span class="ui">Pro</span>)<strong>:</strong> ⋮ মেনু › <span class="ui">নিজের মতো পাতা সাজান</span>। A4 থেকে A0 মাপের পাতায়, খাড়া বা <span class="ui">আড়াআড়ি</span>, দাগ, ছক, লেখা, ছবি, স্কেল বার ও উত্তর তীর যেখানে খুশি বসান। চাপ দিয়ে বাছুন, টেনে সরান, দুই আঙুলে ছোট-বড় করুন বা ঘোরান। <span class="ui">স্কেল লিখুন</span> দিয়ে কাগজের ১ ইঞ্চিতে কত ফুট ঠিক করুন; প্রিন্টে “১০০%” বা “Actual size” বাছলে স্কেল ঠিক থাকে। পাতাটি ম্যাপের সাথে সেভ থাকে। প্রতিটি PDF প্রতিবেদনের তথ্যসহ PDF-এর মতোই: Pro, অথবা একটি বিজ্ঞাপন।</li>
           <li><strong>আগে দেখে নিন:</strong> জমির টুল, তুলনামূলক নকশা ও দাগ ভাগে <span class="ui">PDF দেখুন</span> চাপলে শেয়ার করার আগেই পাতাগুলো দেখা যায়। দেখা ফ্রি।</li>
           <li><strong>ব্যাকআপ:</strong> সেটিংস › <span class="ui">ম্যাপ ও দাগের ব্যাকআপ নিন</span> প্রতিটি ম্যাপ, দাগ ও গুগল ম্যাপ আউটলাইনসহ একটি ফাইল সংরক্ষণ করে। নতুন ফোনে <span class="ui">ব্যাকআপ থেকে ফিরিয়ে আনুন</span> সেগুলো ফিরিয়ে আনে; ফোনে যা আগে থেকে আছে তার কিছুই মোছা হয় না। (প্রথম দিকের ব্যবহারকারী: নতুন ফোনে ফ্রি Pro-র জন্য <a href="#bn-q-restore-code">রিস্টোর কোড</a> লাগে।) সেভ করার পর ফাইলটি আবার পড়ে যাচাই হয়; পুরোটা লেখা না গেলে (কার্ড ভর্তি বা সংযোগ কেটে গেলে) ফাইলটি মুছে অ্যাপ তা জানায়।</li>
@@ -1902,7 +1899,7 @@
 
         <h3>৭. নির্ভুলতার পরামর্শ</h3>
         <ol>
-          <li>শুধু ছাপা স্কেল নয়, শিটের <strong>চেইন স্কেল বার</strong> দিয়ে ক্যালিব্রেট করুন: পুরনো কাগজ সংকুচিত হয় এবং স্ক্যান ছোট-বড় হয়ে যায়।</li>
+          <li>আগে <strong>রেকর্ডে জমি জানা আছে</strong> এমন একটি দাগ মাপুন। মিলে গেলে ছাপা স্কেলই রাখুন। না মিললে জানা কোনো দূরত্ব বা চেইন স্কেল বার দিয়ে ক্যালিব্রেট করুন; বারটি হাতে আঁকা বলে নিজেই একটু কম-বেশি হতে পারে।</li>
           <li>ছাপা রেখা কয়েক পিক্সেল মোটা না দেখা পর্যন্ত জুম করুন এবং প্রতিটি কোণ রেখার <strong>ঠিক মাঝখানে</strong> বসান।</li>
           <li>স্ক্যান করা ম্যাপ হাতে আঁকা শিটের কপি। রেকর্ডকৃত আয়তন থেকে সামান্য পার্থক্য আশা করুন, এবং অ্যাপটি যাচাই ও পরিকল্পনার জন্য ব্যবহার করুন, আইনি জরিপ হিসেবে নয়।</li>
         </ol>
@@ -1927,7 +1924,7 @@
           <li><strong>প্রতিটি চিহ্ন মেলান:</strong> চিহ্নের নম্বরে ট্যাপ করে স্যাটেলাইট ম্যাপে খুঁজে <span class="ui">এখানে বসান</span>
             চাপুন, অথবা জায়গায় দাঁড়িয়ে <span class="ui">জিপিএস</span> চাপুন। দুটি চিহ্ন মেলালেই ম্যাপ বসে যায়; বেশি দিলে যাচাই হয়,
             আর অ্যাপ দেখায় কোন চিহ্ন কত মিটার সরে আছে।</li>
-          <li><strong>মিলছে কি?</strong> বসানোর পর অ্যাপ জিজ্ঞেস করে মৌজা ম্যাপের দাগ মাঠের সীমানার সাথে মিলছে কিনা। না মিললে সাধারণ কারণ স্ক্যানের স্কেল: <span class="ui">স্কেল যাচাই করুন (ক্যালিব্রেশন)</span> চেপে চেইন স্কেল বার দিয়ে ক্যালিব্রেট করুন।</li>
+          <li><strong>মিলছে কি?</strong> বসানোর পর অ্যাপ জিজ্ঞেস করে মৌজা ম্যাপের দাগ মাঠের সীমানার সাথে মিলছে কিনা। না মিললে একটি কারণ হতে পারে স্ক্যানের স্কেল: রেকর্ডে জমি জানা আছে এমন একটি দাগ মাপুন, সেটিও না মিললে <span class="ui">স্কেল যাচাই করুন (ক্যালিব্রেশন)</span> চাপুন।</li>
           <li>আপনার দাগগুলো স্যাটেলাইট ম্যাপে হলুদ রঙে দেখায়। কোনোটিতে ট্যাপ করে মৌজা ম্যাপের আয়তন আর বসানো অবস্থার আয়তন মিলিয়ে
             দেখুন, অথবা <span class="ui">গুগল ম্যাপে কপি করুন</span> চেপে গুগল ম্যাপ ট্যাবে কোণগুলো ঠিক করুন।</li>
           <li><strong>পুরো মৌজা ম্যাপ:</strong> দুটি চিহ্ন মেলানো থাকলে লেয়ার বোতাম › <span class="ui">পুরো মৌজা ম্যাপ</span> পুরো স্ক্যান করা শিট
@@ -2035,8 +2032,10 @@
           <li id="bn-corner"><strong>কোনা থেকে:</strong> দাগের কোনা থেকে একটি টুকরো কাটতে, যেমন দোকানের জন্য ৫ শতক। <span class="ui">লাইন টেনে</span>-র নিচে <span class="ui">কোনা থেকে</span> বেছে কোনাটিতে চাপুন। এক বাহু ধরে (যেমন রাস্তার দিকে) দৈর্ঘ্য আর কত শতক লিখুন; বাকিটা নিজে হিসাব হয়, লেখার সাথে সাথে নকশা বদলায়।
             <span class="ui">আকার বদলান (ভেতরের বাহু, কর্ণ)</span> চাপলে ভেতরের বাহু বা কর্ণও লেখা যায়: এই তিনটি আর শতকের মধ্যে বেশি হলে দুটি। মাপ দাগের সাথে না মিললে অ্যাপ জানায়। <span class="ui">বিন্দুগুলো হাতে সরান</span> চাপলে টুকরোটি মোড়সহ লাইন হয়ে যায়, তখন টেনে ঠিক করা যায়।</li>
           <li id="bn-road"><strong>যেকোনো আকৃতির রাস্তা আঁকা:</strong> <span class="ui">লাইন টেনে</span>-র নিচে <span class="ui">রাস্তা আঁকুন</span> বেছে রাস্তার চওড়া দিন। শুরুতে, প্রতিটি মোড়ে ও শেষে <span class="ui">এখানে বিন্দু দিন</span> চাপুন; T-এর জন্য <span class="ui">+ আরেকটি শাখা (T আকৃতি)</span>।
-            বাহু ধরে গেলে রাস্তা দাগের ভেতরে পুরো চওড়ায় বসে, মাঝখান দিয়ে গেলে লাইনের দুই পাশে সমান। ভাগ করার আগে বা পরে, দুভাবেই হয়: আগে ভাগ করা দাগে <span class="ui">রাস্তা কেটে নিন</span> চাপলে যে যে ভাগের ওপর দিয়ে যায়, সেগুলো থেকেই কাটা হয়, আর ভাগের নাম ঠিক থাকে।
+            বাইরের বাহু ধরে গেলে রাস্তা দাগের ভেতরে পুরো চওড়ায় বসে; অন্য জায়গায় <span class="ui">লাইনের দুই পাশে সমান</span> বা <span class="ui">লাইনের এক পাশে পুরোটা</span> বেছে নিন। ভাগ করার আগে বা পরে, দুভাবেই হয়: আগে ভাগ করা দাগে <span class="ui">রাস্তা কেটে নিন</span> চাপলে যে যে ভাগের ওপর দিয়ে যায়, সেগুলো থেকেই কাটা হয়, আর ভাগের নাম ঠিক থাকে।
             রাস্তার অন্তত এক মাথা দাগের সীমানায় লাগতে হবে, আর রাস্তা ঘুরে নিজের সাথে মিলতে পারবে না।</li>
+          <li><strong>দুই দাগের মাঝে রাস্তা:</strong> দুই দাগের মাঝের বাহু ধরে আঁকুন, আর <span class="ui">পাশের দাগ থেকেও জমি নিন:</span>-এর নিচে পাশের দাগে টিক দিন। তখন ৬ ফুট রাস্তায় দুই দাগ থেকে ৩ ফুট করে যায়। এক পাশে পুকুর হলে পুরোটা অন্য দাগ থেকে নিন।</li>
+          <li><strong>ভাগ না করে রাস্তা দেখা:</strong> <span class="ui">ভাগ না করে ম্যাপে রাখুন</span> চাপলে দাগ আস্ত থাকে, আর রাস্তা ও বাকি জমির মাপ ম্যাপে ও দাগের PDF-এ দেখায়। পরে দাগটি বেছে রাস্তা বদলানো, কাটা বা মোছা যায়।</li>
           <li><strong>এই অংশে দৈর্ঘ্য লেখার ঘর দুটি,</strong> ফুট ও ইঞ্চি: ৩৮′ ১১″-এর জন্য ৩৮ ও ১১। মূল একক মিটার হলে একটি ঘর।</li>
           <li><strong>নাম:</strong> চাইলে কমা দিয়ে নাম লিখুন, যেমন <span class="ui">রহিম, করিম</span>। ভাগের গায়ে ও PDF-এ নাম দেখায়।</li>
           <li>ভাগগুলো ম্যাপে রঙে দেখায়, প্রতিটির জমি শতক, কাঠা ও কানি–গণ্ডায়। কোনো ভাগ দুই টুকরো হয়ে গেলে (L বা U আকারের দাগে)
@@ -2140,7 +2139,7 @@
         </details>
         <details>
           <summary>আয়তন আমার খতিয়ান বা দলিলের থেকে আলাদা।</summary>
-          <p>প্রথমে দূরত্ব টুল দিয়ে চেইন স্কেল বারের সাথে ক্যালিব্রেশন যাচাই করুন। স্ক্যান করা হাতে আঁকা ম্যাপে ছোট পার্থক্য স্বাভাবিক। বড় পার্থক্য সাধারণত মানে স্কেল ভুল, কোনো কোণ ভুল রেখায় বসেছে, অথবা ম্যাপে দাগের সীমানা রেকর্ডকৃত সীমানা থেকে আলাদা।</p>
+          <p>স্ক্যান করা হাতে আঁকা ম্যাপে ছোট পার্থক্য স্বাভাবিক। প্রথমে রেকর্ডে জমি জানা আছে এমন আরেকটি দাগ মাপুন। সেটিও একই দিকে কম বা বেশি এলে কারণ সম্ভবত স্কেল: ওপরে “স্কেল ঠিক করা” দেখুন। চেইন স্কেল বার ধরে ক্যালিব্রেট করার পর সব দাগ বেশি বা কম এলে আবার ছাপা স্কেল বেছে মিলিয়ে দেখুন। তা না হলে কোনো কোণ ভুল রেখায় বসেছে, অথবা ম্যাপে দাগের সীমানা রেকর্ডকৃত সীমানা থেকে আলাদা।</p>
         </details>
         <details>
           <summary>ডাউনলোড করা ম্যাপ কোথায় আছে?</summary>
